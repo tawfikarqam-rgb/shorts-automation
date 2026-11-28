@@ -54,7 +54,8 @@
     "The Payment Network That Does Not Lend You Money",
     "The Online Retailer That Made Fast Delivery a Membership",
     "The Assembly Line That Made Cars More Affordable",
-    "The Retailer That Built Loyalty Around Low Prices"
+    "The Retailer That Built Loyalty Around Low Prices",
+    "The Outdoor Brand That Encouraged Repairs"
   ],
   "entries": [
     {
@@ -656,6 +657,20 @@
       "created_at": "2026-11-28T17:01:24.066580+00:00",
       "video_id": "mhTYm-X9D7E",
       "published_at": "2026-11-28T17:01:28.338328+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Outdoor Brand That Encouraged Repairs",
+      "topic_key": "the outdoor brand that encouraged repairs",
+      "script": "Patagonia built a reputation around durable outdoor clothing and environmental commitments. Its repair and resale initiatives encourage customers to keep products in use longer instead of automatically replacing them. That message can strengthen brand loyalty, but it also challenges the usual retail assumption that more frequent purchases are always better. The business question is whether a company can build long-term trust by aligning its operations with the values it promotes.",
+      "script_sha256": "bc07325a8f9763aeebb0078c0e7ef89707f952606ad2974729b494bc7eee2c02",
+      "video_sha256": "c4d32a0fd37728460a2daca7cf14f0586d1f82f31a44174e7f6c66da4813947e",
+      "seed_topic": "The Outdoor Brand That Encouraged Repairs",
+      "run_id": "46198348094",
+      "run_number": "106",
+      "run_attempt": "1",
+      "created_at": "2026-11-28T22:49:58.349662+00:00",
+      "video_id": null
     }
   ]
 }
