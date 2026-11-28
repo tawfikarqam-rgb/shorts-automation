@@ -55,7 +55,8 @@
     "The City That Became a Center of Ancient Paper",
     "The Medieval University That Outlasted Empires",
     "The City That Built a Modern Sewer System",
-    "The Ancient Trade Route That Was Never One Road"
+    "The Ancient Trade Route That Was Never One Road",
+    "The Sailors Who Navigated Without Compasses"
   ],
   "entries": [
     {
@@ -673,6 +674,20 @@
       "created_at": "2026-11-28T17:00:15.762214+00:00",
       "video_id": "P99DjQ_FOSs",
       "published_at": "2026-11-28T17:00:22.594654+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Sailors Who Navigated Without Compasses",
+      "topic_key": "the sailors who navigated without compasses",
+      "script": "Polynesian navigators crossed vast stretches of the Pacific using detailed knowledge of stars, ocean swells, winds, birds, and cloud patterns. Their voyages connected islands separated by thousands of kilometres, long before satellite navigation or modern instruments. This was not guesswork: knowledge was taught, practiced, and refined across generations. The achievement shows that sophisticated navigation can be built from close observation of the natural world.",
+      "script_sha256": "97f2faceb7b5940342551ddefba7236c0953cd8cac32881f45c37944bb41c169",
+      "video_sha256": "6684ee2de5226814ecec6e116164556d7aeabd1470e83d0c7c51eb81cb28a0d5",
+      "seed_topic": "The Sailors Who Navigated Without Compasses",
+      "run_id": "46198348094",
+      "run_number": "106",
+      "run_attempt": "1",
+      "created_at": "2026-11-28T22:51:58.581123+00:00",
+      "video_id": null
     }
   ]
 }
