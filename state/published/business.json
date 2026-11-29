@@ -55,7 +55,8 @@
     "The Online Retailer That Made Fast Delivery a Membership",
     "The Assembly Line That Made Cars More Affordable",
     "The Retailer That Built Loyalty Around Low Prices",
-    "The Outdoor Brand That Encouraged Repairs"
+    "The Outdoor Brand That Encouraged Repairs",
+    "The Airline That Made a Simple Fare Its Strategy"
   ],
   "entries": [
     {
@@ -672,6 +673,20 @@
       "created_at": "2026-11-28T22:49:58.349662+00:00",
       "video_id": "scM2G4PS5_I",
       "published_at": "2026-11-28T22:50:01.843858+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Airline That Made a Simple Fare Its Strategy",
+      "topic_key": "the airline that made a simple fare its strategy",
+      "script": "Southwest Airlines helped popularize a low-cost airline model in the United States through choices such as a relatively standardized fleet, quick aircraft turnarounds, and a focus on point-to-point routes. The model helped control costs and keep operations simple, although it has evolved over time and faces changing market conditions. The lesson is that a clear operating strategy can be more powerful than trying to offer every possible service.",
+      "script_sha256": "6e07b189ac9cbfbe60466ef57359d4c149d298e4d8bd642b156f71aad9eebd7e",
+      "video_sha256": "6e3f091a8bbd231b0698bab5c450cb083ac262df11b8741e5682dbd216430fe0",
+      "seed_topic": "The Airline That Made a Simple Fare Its Strategy",
+      "run_id": "46286707969",
+      "run_number": "107",
+      "run_attempt": "1",
+      "created_at": "2026-11-29T17:01:05.979736+00:00",
+      "video_id": null
     }
   ]
 }
