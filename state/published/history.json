@@ -708,7 +708,7 @@
       "published_at": "2026-11-29T17:02:13.887106+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Greek Fire That Frightened Medieval Fleets",
       "topic_key": "the greek fire that frightened medieval fleets",
       "script": "Byzantine sources describe a naval incendiary weapon often called Greek fire, which could burn on water and was especially feared in sea battles. The exact formula has not survived, and historians debate how it was prepared and delivered. It was not a single magical substance that made the Byzantine Empire invincible. Its importance came from secrecy, specialized equipment, and the psychological effect of a weapon that opponents struggled to counter.",
@@ -719,7 +719,8 @@
       "run_number": "108",
       "run_attempt": "1",
       "created_at": "2026-11-29T23:15:46.394925+00:00",
-      "video_id": null
+      "video_id": "RcxXXIP0BLI",
+      "published_at": "2026-11-29T23:15:50.245740+00:00"
     }
   ]
 }
