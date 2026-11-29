@@ -691,7 +691,7 @@
       "published_at": "2026-11-29T17:01:09.532309+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Company That Made Shipping Containers Standard",
       "topic_key": "the company that made shipping containers standard",
       "script": "Standardized shipping containers transformed global trade by allowing goods to move between ships, trains, and trucks without being unpacked at every transfer. Entrepreneur Malcolm McLean helped drive containerization in the 1950s, and ports gradually redesigned cranes, terminals, and logistics around the new system. The result was faster handling and lower costs, but it required coordination across shipping companies, ports, and governments.",
@@ -702,7 +702,8 @@
       "run_number": "108",
       "run_attempt": "1",
       "created_at": "2026-11-29T23:11:15.421043+00:00",
-      "video_id": null
+      "video_id": "gx9lMvCqb4A",
+      "published_at": "2026-11-29T23:11:19.435685+00:00"
     }
   ]
 }
