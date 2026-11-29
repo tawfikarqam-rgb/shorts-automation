@@ -57,7 +57,8 @@
     "The City That Built a Modern Sewer System",
     "The Ancient Trade Route That Was Never One Road",
     "The Sailors Who Navigated Without Compasses",
-    "The Tunguska Blast That Flattened a Forest"
+    "The Tunguska Blast That Flattened a Forest",
+    "The Greek Fire That Frightened Medieval Fleets"
   ],
   "entries": [
     {
@@ -705,6 +706,20 @@
       "created_at": "2026-11-29T17:02:09.841941+00:00",
       "video_id": "Y0lH7vtP-oQ",
       "published_at": "2026-11-29T17:02:13.887106+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Greek Fire That Frightened Medieval Fleets",
+      "topic_key": "the greek fire that frightened medieval fleets",
+      "script": "Byzantine sources describe a naval incendiary weapon often called Greek fire, which could burn on water and was especially feared in sea battles. The exact formula has not survived, and historians debate how it was prepared and delivered. It was not a single magical substance that made the Byzantine Empire invincible. Its importance came from secrecy, specialized equipment, and the psychological effect of a weapon that opponents struggled to counter.",
+      "script_sha256": "4939860eb56d33eb304cc37d73f57d250086fe238ffe828da9b025b23c329501",
+      "video_sha256": "7237f764462f437e19b0c698693e5c89da243b7edc88ef753de0445fec640c9f",
+      "seed_topic": "The Greek Fire That Frightened Medieval Fleets",
+      "run_id": "46321559695",
+      "run_number": "108",
+      "run_attempt": "1",
+      "created_at": "2026-11-29T23:15:46.394925+00:00",
+      "video_id": null
     }
   ]
 }
