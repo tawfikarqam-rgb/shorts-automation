@@ -56,7 +56,8 @@
     "The Assembly Line That Made Cars More Affordable",
     "The Retailer That Built Loyalty Around Low Prices",
     "The Outdoor Brand That Encouraged Repairs",
-    "The Airline That Made a Simple Fare Its Strategy"
+    "The Airline That Made a Simple Fare Its Strategy",
+    "The Company That Made Shipping Containers Standard"
   ],
   "entries": [
     {
@@ -688,6 +689,20 @@
       "created_at": "2026-11-29T17:01:05.979736+00:00",
       "video_id": "ZhWMjwUtp5E",
       "published_at": "2026-11-29T17:01:09.532309+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Company That Made Shipping Containers Standard",
+      "topic_key": "the company that made shipping containers standard",
+      "script": "Standardized shipping containers transformed global trade by allowing goods to move between ships, trains, and trucks without being unpacked at every transfer. Entrepreneur Malcolm McLean helped drive containerization in the 1950s, and ports gradually redesigned cranes, terminals, and logistics around the new system. The result was faster handling and lower costs, but it required coordination across shipping companies, ports, and governments.",
+      "script_sha256": "88ba7bcea2dc21cabd68fa777fa70eae0baf487f1276da4c59bc2078bb922af8",
+      "video_sha256": "0cdb154bf71faa6d40dccb615d10bdfaab9b5985407fe876b110cedb61ae79b6",
+      "seed_topic": "The Company That Made Shipping Containers Standard",
+      "run_id": "46321559695",
+      "run_number": "108",
+      "run_attempt": "1",
+      "created_at": "2026-11-29T23:11:15.421043+00:00",
+      "video_id": null
     }
   ]
 }
