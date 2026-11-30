@@ -57,7 +57,8 @@
     "The Retailer That Built Loyalty Around Low Prices",
     "The Outdoor Brand That Encouraged Repairs",
     "The Airline That Made a Simple Fare Its Strategy",
-    "The Company That Made Shipping Containers Standard"
+    "The Company That Made Shipping Containers Standard",
+    "The Tire Company That Created a Travel Guide"
   ],
   "entries": [
     {
@@ -704,6 +705,20 @@
       "created_at": "2026-11-29T23:11:15.421043+00:00",
       "video_id": "gx9lMvCqb4A",
       "published_at": "2026-11-29T23:11:19.435685+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Tire Company That Created a Travel Guide",
+      "topic_key": "the tire company that created a travel guide",
+      "script": "Michelin began publishing travel guides to encourage motorists to explore and, indirectly, use more tires. Over time, the guide developed restaurant ratings that became influential in the food world. The company turned a marketing idea into a trusted information product with a life beyond its original purpose. It is an unusual example of a brand building authority by helping customers do something related to its industry.",
+      "script_sha256": "a0eb82996053cba842d3354b75bbe199cb044bd28bd610cffcb7257ea53b7026",
+      "video_sha256": "4f8b3f5664d8b45c3a648e1464711f25fd2f18bec399c836a91a995abae6277a",
+      "seed_topic": "The Tire Company That Created a Travel Guide",
+      "run_id": "46516306924",
+      "run_number": "109",
+      "run_attempt": "1",
+      "created_at": "2026-11-30T21:29:23.800349+00:00",
+      "video_id": null
     }
   ]
 }
