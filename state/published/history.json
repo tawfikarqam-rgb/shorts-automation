@@ -724,7 +724,7 @@
       "published_at": "2026-11-29T23:15:50.245740+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Lighthouse Lens That Made Light Travel Farther",
       "topic_key": "the lighthouse lens that made light travel farther",
       "script": "Before modern electric lamps, lighthouse keepers needed a way to make a modest flame visible over long distances. French physicist Augustin-Jean Fresnel developed a special lens made from concentric rings that could gather and direct light efficiently. Fresnel lenses became a major improvement in maritime navigation. The clever part was not making the flame stronger; it was controlling where its light went.",
@@ -735,7 +735,8 @@
       "run_number": "109",
       "run_attempt": "1",
       "created_at": "2026-11-30T21:30:53.918226+00:00",
-      "video_id": null
+      "video_id": "mbmCJ-HamZQ",
+      "published_at": "2026-11-30T21:30:57.694841+00:00"
     }
   ]
 }
