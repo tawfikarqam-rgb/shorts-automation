@@ -755,7 +755,7 @@
       "published_at": "2026-12-05T17:39:26.923026+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Portable Music Player That Changed How People Listened",
       "topic_key": "the portable music player that changed how people listened",
       "script": "Sony introduced the Walkman in 1979, making it practical for people to carry a small cassette player and listen through headphones while moving around. The device did not invent portable audio, but its design helped turn personal listening into a mainstream habit. It changed how people used music in public spaces and helped establish a new category of consumer electronics.",
@@ -766,7 +766,8 @@
       "run_number": "116",
       "run_attempt": "1",
       "created_at": "2026-12-05T23:25:18.258271+00:00",
-      "video_id": null
+      "video_id": "_QvmzY2nGzk",
+      "published_at": "2026-12-05T23:25:23.072472+00:00"
     }
   ]
 }
