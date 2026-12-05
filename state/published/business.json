@@ -59,7 +59,8 @@
     "The Airline That Made a Simple Fare Its Strategy",
     "The Company That Made Shipping Containers Standard",
     "The Tire Company That Created a Travel Guide",
-    "The Company That Made a Shoe Famous With a Slogan"
+    "The Company That Made a Shoe Famous With a Slogan",
+    "The Company That Turned a Search Engine into an Advertising Business"
   ],
   "entries": [
     {
@@ -736,6 +737,20 @@
       "created_at": "2026-12-02T05:52:15.621753+00:00",
       "video_id": "VOvTtHLBoU4",
       "published_at": "2026-12-02T05:52:19.259486+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Company That Turned a Search Engine into an Advertising Business",
+      "topic_key": "the company that turned a search engine into an advertising business",
+      "script": "Google developed an advertising model that connected search queries with relevant sponsored listings. Advertisers could bid on keywords and pay when users clicked, making search intent commercially valuable. The model created a large revenue stream around a service people could use without paying directly. Its success also raised lasting questions about advertising, privacy, and the influence of ranking systems.",
+      "script_sha256": "ffc6757015792bfe63a10ed5ea20fe9599cd055f34e99b9e5580455212b7a3a3",
+      "video_sha256": "cd88abf4663faa8baf4b863eb0b651238fe6b0674298f4ebc95c400ac8ad72d7",
+      "seed_topic": "The Company That Turned a Search Engine into an Advertising Business",
+      "run_id": "47548731386",
+      "run_number": "115",
+      "run_attempt": "1",
+      "created_at": "2026-12-05T17:39:21.967085+00:00",
+      "video_id": null
     }
   ]
 }
