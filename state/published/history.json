@@ -59,7 +59,8 @@
     "The Sailors Who Navigated Without Compasses",
     "The Tunguska Blast That Flattened a Forest",
     "The Greek Fire That Frightened Medieval Fleets",
-    "The Lighthouse Lens That Made Light Travel Farther"
+    "The Lighthouse Lens That Made Light Travel Farther",
+    "The Doctor Who Helped Turn Vaccination into a Practice"
   ],
   "entries": [
     {
@@ -737,6 +738,20 @@
       "created_at": "2026-11-30T21:30:53.918226+00:00",
       "video_id": "mbmCJ-HamZQ",
       "published_at": "2026-11-30T21:30:57.694841+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Doctor Who Helped Turn Vaccination into a Practice",
+      "topic_key": "the doctor who helped turn vaccination into a practice",
+      "script": "In 1796, English physician Edward Jenner tested the idea that exposure to cowpox could protect against smallpox. His work helped establish the principle of vaccination, although the practice developed through later research and public-health campaigns. Smallpox was eventually eradicated through a coordinated global vaccination effort, certified by the World Health Organization in 1980. The story shows how one medical observation can contribute to a major public-health transformation.",
+      "script_sha256": "27b444fa133881036f17c63fa8aa641fab51489586fca10ac800f72211e68c5c",
+      "video_sha256": "a5292177b9a39c2e1531357c3c0d01d5d0a984cd850ead4e7cb6aa2a6480f2c8",
+      "seed_topic": "The Doctor Who Helped Turn Vaccination into a Practice",
+      "run_id": "47548731386",
+      "run_number": "115",
+      "run_attempt": "1",
+      "created_at": "2026-12-05T17:46:37.761875+00:00",
+      "video_id": null
     }
   ]
 }
