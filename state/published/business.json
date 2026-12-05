@@ -60,7 +60,8 @@
     "The Company That Made Shipping Containers Standard",
     "The Tire Company That Created a Travel Guide",
     "The Company That Made a Shoe Famous With a Slogan",
-    "The Company That Turned a Search Engine into an Advertising Business"
+    "The Company That Turned a Search Engine into an Advertising Business",
+    "The Portable Music Player That Changed How People Listened"
   ],
   "entries": [
     {
@@ -752,6 +753,20 @@
       "created_at": "2026-12-05T17:39:21.967085+00:00",
       "video_id": "RKYsFmeSsWw",
       "published_at": "2026-12-05T17:39:26.923026+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Portable Music Player That Changed How People Listened",
+      "topic_key": "the portable music player that changed how people listened",
+      "script": "Sony introduced the Walkman in 1979, making it practical for people to carry a small cassette player and listen through headphones while moving around. The device did not invent portable audio, but its design helped turn personal listening into a mainstream habit. It changed how people used music in public spaces and helped establish a new category of consumer electronics.",
+      "script_sha256": "abe3d8d31a14be4606c447ae6fc8fb40092e406f52fa24dfbaed5825b6fa8e0a",
+      "video_sha256": "bbfb5ac640ef1fcab4f282376de6cd9cdf4bdb0e28bdd9aed9c15699070d81e6",
+      "seed_topic": "The Portable Music Player That Changed How People Listened",
+      "run_id": "47581415046",
+      "run_number": "116",
+      "run_attempt": "1",
+      "created_at": "2026-12-05T23:25:18.258271+00:00",
+      "video_id": null
     }
   ]
 }
