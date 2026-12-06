@@ -62,7 +62,8 @@
     "The Lighthouse Lens That Made Light Travel Farther",
     "The Doctor Who Helped Turn Vaccination into a Practice",
     "Petra's Water System Kept a Desert City Alive",
-    "The Ship Burial Found at Sutton Hoo"
+    "The Ship Burial Found at Sutton Hoo",
+    "The Map Projection That Changed Navigation"
   ],
   "entries": [
     {
@@ -785,6 +786,20 @@
       "created_at": "2026-12-06T17:12:55.409417+00:00",
       "video_id": "vJk9fVUlLfk",
       "published_at": "2026-12-06T17:12:59.708715+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Map Projection That Changed Navigation",
+      "topic_key": "the map projection that changed navigation",
+      "script": "In 1569, Flemish cartographer Gerardus Mercator published a world map using a projection that became especially useful for maritime navigation. It represents constant compass bearings as straight lines, helping sailors plot courses. The trade-off is that areas near the poles appear greatly enlarged, so the map distorts relative land size. The projection is useful for a particular task, but it is not a neutral picture of the planet.",
+      "script_sha256": "9e625c4261801876f2bd1d5f5cf1a6bdec19f32b85fa5f3554798c297d542284",
+      "video_sha256": "8bd4243c26352ce60a9a09c00eb101a7ccab52ec39428ef010aada8e85896672",
+      "seed_topic": "The Map Projection That Changed Navigation",
+      "run_id": "47715550190",
+      "run_number": "118",
+      "run_attempt": "1",
+      "created_at": "2026-12-06T23:38:35.419666+00:00",
+      "video_id": null
     }
   ]
 }
