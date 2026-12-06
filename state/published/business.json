@@ -771,7 +771,7 @@
       "published_at": "2026-12-05T23:25:23.072472+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Food Storage Business Built on Demonstrations",
       "topic_key": "the food storage business built on demonstrations",
       "script": "Tupperware became widely known for selling reusable food-storage containers through home demonstrations and direct selling. The approach let customers see how the products worked and created a social setting for sales. It also built a network of independent sellers rather than relying only on traditional retail shelves. The model illustrates how distribution and customer education can be part of the product experience.",
@@ -782,7 +782,8 @@
       "run_number": "117",
       "run_attempt": "1",
       "created_at": "2026-12-06T17:10:06.939927+00:00",
-      "video_id": null
+      "video_id": "JJXA2D7o0-8",
+      "published_at": "2026-12-06T17:10:13.008940+00:00"
     }
   ]
 }
