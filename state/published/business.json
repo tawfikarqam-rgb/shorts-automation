@@ -62,7 +62,8 @@
     "The Company That Made a Shoe Famous With a Slogan",
     "The Company That Turned a Search Engine into an Advertising Business",
     "The Portable Music Player That Changed How People Listened",
-    "The Food Storage Business Built on Demonstrations"
+    "The Food Storage Business Built on Demonstrations",
+    "The Open Software Platform That Helped Android Spread"
   ],
   "entries": [
     {
@@ -784,6 +785,20 @@
       "created_at": "2026-12-06T17:10:06.939927+00:00",
       "video_id": "JJXA2D7o0-8",
       "published_at": "2026-12-06T17:10:13.008940+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Open Software Platform That Helped Android Spread",
+      "topic_key": "the open software platform that helped android spread",
+      "script": "Google introduced Android as an open-source mobile operating system that device makers could adapt for different phones and markets. This helped a wide range of manufacturers enter the smartphone business without building a complete operating system from scratch. The platform's openness encouraged scale and variety, while also creating challenges around updates, compatibility, and security across many devices.",
+      "script_sha256": "6f61d1e9bb1b23f20ebf8aa28df26435ee8d562b69aaa88a6c6930cf54f0682a",
+      "video_sha256": "6f5c317d33c05965947f570d099baee968fc75fba5083ee803fed510e2292ec2",
+      "seed_topic": "The Open Software Platform That Helped Android Spread",
+      "run_id": "47715550190",
+      "run_number": "118",
+      "run_attempt": "1",
+      "created_at": "2026-12-06T23:24:21.199570+00:00",
+      "video_id": null
     }
   ]
 }
