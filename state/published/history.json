@@ -803,7 +803,7 @@
       "video_id": null
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Railroad That Joined America's Coasts",
       "topic_key": "the railroad that joined america s coasts",
       "script": "The First Transcontinental Railroad in the United States was completed in 1869 when the Central Pacific and Union Pacific lines met at Promontory Summit in Utah. The connection made long-distance travel and freight movement across the continent faster than many earlier routes. Construction relied on the labor of thousands of workers, including many Chinese immigrants on the western line. The project reshaped trade, migration, and settlement.",
@@ -814,7 +814,8 @@
       "run_number": "119",
       "run_attempt": "1",
       "created_at": "2026-12-07T22:06:03.026202+00:00",
-      "video_id": null
+      "video_id": "_DxEwyAXnCc",
+      "published_at": "2026-12-07T22:06:07.481044+00:00"
     }
   ]
 }
