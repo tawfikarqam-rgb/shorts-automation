@@ -63,7 +63,8 @@
     "The Company That Turned a Search Engine into an Advertising Business",
     "The Portable Music Player That Changed How People Listened",
     "The Food Storage Business Built on Demonstrations",
-    "The Open Software Platform That Helped Android Spread"
+    "The Open Software Platform That Helped Android Spread",
+    "The Marketplace That Made Buyer Feedback Part of Trust"
   ],
   "entries": [
     {
@@ -800,6 +801,20 @@
       "created_at": "2026-12-06T23:24:21.199570+00:00",
       "video_id": "rZgSy9w37Gw",
       "published_at": "2026-12-06T23:24:26.242964+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Marketplace That Made Buyer Feedback Part of Trust",
+      "topic_key": "the marketplace that made buyer feedback part of trust",
+      "script": "eBay grew by connecting individual buyers and sellers who often had never met. Its feedback and rating systems gave users a way to assess transaction history and build trust in a marketplace with many independent participants. Ratings cannot eliminate fraud or every bad experience, but they help make reputation visible. The platform's value comes partly from the network of participants and the information they leave behind.",
+      "script_sha256": "26dd709b8a49d5889424f78f4aebca349bf20d5c4e8832b8ccf110920daa863c",
+      "video_sha256": "cab7e40854e6d6e0cf8eb21a0759c9dc72d7ad3614269bad6b494340c004e39c",
+      "seed_topic": "The Marketplace That Made Buyer Feedback Part of Trust",
+      "run_id": "47927437610",
+      "run_number": "119",
+      "run_attempt": "1",
+      "created_at": "2026-12-07T21:56:40.750875+00:00",
+      "video_id": null
     }
   ]
 }
