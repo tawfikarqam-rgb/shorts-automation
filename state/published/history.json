@@ -819,7 +819,7 @@
       "published_at": "2026-12-07T22:06:07.481044+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Flight Across the Atlantic That Came Before Lindbergh",
       "topic_key": "the flight across the atlantic that came before lindbergh",
       "script": "In June 1919, British aviators John Alcock and Arthur Brown completed the first nonstop transatlantic flight by airplane, travelling from Newfoundland to Ireland in a modified Vickers Vimy bomber. They faced difficult weather and navigation conditions and landed in a bog. Their achievement came eight years before Charles Lindbergh's famous solo flight, showing that aviation milestones often build on less remembered earlier attempts.",
@@ -830,7 +830,8 @@
       "run_number": "120",
       "run_attempt": "1",
       "created_at": "2026-12-08T20:29:25.705103+00:00",
-      "video_id": null
+      "video_id": "ZQFAjFf_kic",
+      "published_at": "2026-12-08T20:29:29.912694+00:00"
     }
   ]
 }
