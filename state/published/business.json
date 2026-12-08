@@ -64,7 +64,8 @@
     "The Portable Music Player That Changed How People Listened",
     "The Food Storage Business Built on Demonstrations",
     "The Open Software Platform That Helped Android Spread",
-    "The Marketplace That Made Buyer Feedback Part of Trust"
+    "The Marketplace That Made Buyer Feedback Part of Trust",
+    "The Company That Made Home Improvement a Warehouse Experience"
   ],
   "entries": [
     {
@@ -816,6 +817,20 @@
       "created_at": "2026-12-07T21:56:40.750875+00:00",
       "video_id": "W3WbthLR_Do",
       "published_at": "2026-12-07T21:56:45.148540+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Company That Made Home Improvement a Warehouse Experience",
+      "topic_key": "the company that made home improvement a warehouse experience",
+      "script": "The Home Depot grew by building large-format stores with broad selections of tools, building materials, and home-improvement products. Its model served both professional contractors and do-it-yourself customers, combining product range with staff advice and in-store availability. The warehouse format required substantial inventory and logistics, but it made a wide range of supplies accessible in one trip.",
+      "script_sha256": "e67e26b60c0417a83c9f5411579eb179b0a69517fa79dc9b28af66634cb2e5e2",
+      "video_sha256": "8565d3c4da31c8e8ba8643995b501570c22136e8c2450b7f83ed08f6759d5474",
+      "seed_topic": "The Company That Made Home Improvement a Warehouse Experience",
+      "run_id": "48153151405",
+      "run_number": "120",
+      "run_attempt": "1",
+      "created_at": "2026-12-08T20:28:18.629273+00:00",
+      "video_id": null
     }
   ]
 }
