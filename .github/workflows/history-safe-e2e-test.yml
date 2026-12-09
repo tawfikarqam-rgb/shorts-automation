@@ -1,0 +1,182 @@
+name: History Short - Safe End-to-End Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: history-safe-e2e-test
+  cancel-in-progress: false
+
+jobs:
+  generate-history-test:
+    name: Generate one History Short (no publishing)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CHANNEL_NAME: history
+    steps:
+      - name: Checkout automation repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install FFmpeg and fonts
+        timeout-minutes: 8
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fontconfig fonts-dejavu-core
+          ffmpeg -version | sed -n '1p'
+          ffprobe -version | sed -n '1p'
+          ffmpeg -hide_banner -filters 2>&1 | grep -F drawtext
+          test -s /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+      - name: Install Python validation dependencies and run tests
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check requests Pillow
+          python -m py_compile scripts/*.py
+          python -m unittest discover -s tests -v
+      - name: Select one unused reviewed History story
+        run: |
+          set -euo pipefail
+          python scripts/daily_story.py
+          test -n "$STORY_TOPIC"
+          test -n "$VIDEO_SCRIPT"
+          test -n "$IMAGE_SEARCHES"
+          echo "SELECTED_HISTORY_STORY=$STORY_TOPIC"
+          echo "SAFE_STORY_SELECTION=PASS"
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: false
+      - name: Download MoneyPrinterTurbo
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          git clone --depth 1 https://github.com/harry0703/MoneyPrinterTurbo.git MoneyPrinterTurbo
+          test -f MoneyPrinterTurbo/pyproject.toml
+          test -f MoneyPrinterTurbo/cli.py
+          test -f MoneyPrinterTurbo/config.example.toml
+      - name: Install MoneyPrinterTurbo dependencies
+        working-directory: MoneyPrinterTurbo
+        timeout-minutes: 18
+        run: |
+          set -euo pipefail
+          uv sync --frozen
+          cp config.example.toml config.toml
+          uv run python cli.py --help
+          printf '\nedge_tts_timeout = 90\nsubtitle_provider = "edge"\n' >> config.toml
+      - name: Generate up to 3 optional Cloudflare scene images
+        timeout-minutes: 12
+        env:
+          CLOUDFLARE_ACCOUNT_ID: \${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: \${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          python scripts/generate_cloudflare_images.py
+      - name: Download openly licensed story images
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          python scripts/download_images.py
+          test -s MoneyPrinterTurbo/storage/local_videos/image_manifest.json
+          test -s MoneyPrinterTurbo/storage/local_videos/image_sources.json
+      - name: Create History thumbnail
+        run: |
+          set -euo pipefail
+          python scripts/create_thumbnail.py
+          test -s output/thumbnail.jpg
+          file output/thumbnail.jpg
+      - name: Install subtitle font
+        run: |
+          set -euo pipefail
+          mkdir -p MoneyPrinterTurbo/resource/fonts
+          cp /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf MoneyPrinterTurbo/resource/fonts/DejaVuSans-Bold.ttf
+          test -s MoneyPrinterTurbo/resource/fonts/DejaVuSans-Bold.ttf
+      - name: Generate one narrated vertical History Short
+        working-directory: MoneyPrinterTurbo
+        timeout-minutes: 20
+        run: |
+          set -euo pipefail
+          MATERIALS="$(python -c 'import json; print(",".join(json.load(open("storage/local_videos/image_manifest.json"))))')"
+          test -n "$MATERIALS"
+          GENERATED=0
+          for VOICE in en-US-AndrewNeural en-US-GuyNeural en-US-BrianNeural en-US-AriaNeural; do
+            if uv run python cli.py \
+              --video-script "$VIDEO_SCRIPT" \
+              --video-source local \
+              --video-materials "$MATERIALS" \
+              --video-language en-US \
+              --video-aspect 9:16 \
+              --video-concat-mode sequential \
+              --image-motion zoom \
+              --voice-name "$VOICE" \
+              --bgm-type none \
+              --video-count 1 \
+              --subtitle-enabled \
+              --subtitle-position bottom \
+              --font-name DejaVuSans-Bold.ttf \
+              --font-size 76 \
+              --text-fore-color "#FFFFFF" \
+              --stroke-color "#000000" \
+              --stroke-width 4 \
+              --subtitle-background-enabled \
+              --subtitle-background-color "#000000" \
+              --rounded-subtitle-background; then
+              GENERATED=1
+              echo "Narration succeeded with $VOICE"
+              break
+            fi
+            echo "Voice $VOICE failed; trying next configured free Edge voice."
+          done
+          if [ "$GENERATED" -ne 1 ]; then
+            echo "::error::All configured Edge TTS voices failed."
+            exit 1
+          fi
+      - name: Locate, validate, and stage generated MP4
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          VIDEO="$(find MoneyPrinterTurbo/storage/tasks -type f -name '*.mp4' -printf '%T@ %p\n' 2>/dev/null | sort -nr | head -n 1 | cut -d' ' -f2-)"
+          if [ -z "$VIDEO" ] || [ ! -s "$VIDEO" ]; then
+            echo "::error::No generated MP4 was found."
+            find MoneyPrinterTurbo/storage/tasks -maxdepth 4 -type f 2>/dev/null | tail -n 50 || true
+            exit 1
+          fi
+          cp "$VIDEO" output/final_short.mp4
+          python scripts/validate_short.py output/final_short.mp4
+      - name: Verify History CTA is skipped and validate final video
+        working-directory: MoneyPrinterTurbo
+        run: |
+          set -euo pipefail
+          uv run python ../scripts/append_cta.py ../output/final_short.mp4
+          python ../scripts/validate_short.py ../output/final_short.mp4
+      - name: Save test metadata
+        if: always()
+        run: |
+          mkdir -p output
+          {
+            echo "CHANNEL=history"
+            echo "STORY_TOPIC=$STORY_TOPIC"
+            echo "RUN_ID=$GITHUB_RUN_ID"
+            echo "PUBLISHING=DISABLED"
+            echo "YOUTUBE_UPLOAD=NOT_RUN"
+            echo "LEDGER_WRITES=NOT_RUN"
+          } > output/test_metadata.txt
+          cp MoneyPrinterTurbo/storage/local_videos/image_sources.json output/image_sources.json 2>/dev/null || true
+      - name: Upload generated test files (no YouTube upload)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: history-safe-e2e-test-\${{ github.run_id }}
+          path: |
+            output/final_short.mp4
+            output/thumbnail.jpg
+            output/image_sources.json
+            output/test_metadata.txt
+          if-no-files-found: warn
+          retention-days: 7
