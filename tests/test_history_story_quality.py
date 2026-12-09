@@ -23,6 +23,20 @@ TARGETS = {
     "The First Modern Olympic Games Returned to Athens",
     "The Walls That Protected Constantinople for Centuries",
     "The Medieval Clock That Still Keeps Time",
+    "The Watch That Helped Ships Find Their Longitude",
+    "Magna Carta Was Cancelled Just Weeks After It Was Sealed",
+    "A Moon Landing Mission Became a Fight to Get Home",
+    "The Medieval Chess Pieces Buried on a Scottish Island",
+    "The Teenager Who Unearthed a Giant Sea Reptile",
+    "The Map That Helped Track a Cholera Outbreak",
+    "The Ancient City With Drains Beneath Its Streets",
+    "The Museum That Opened to the Public in 1683",
+    "The Printed Scroll Dated to the Year 868",
+    "The Painted Faces That Preserved Roman-Egyptian Lives",
+    "London's Beer Flood Came From a Broken Brewery Vat",
+    "The Stamp That Changed How the World Sent Letters",
+    "The Nurse Who Used a Diagram to Challenge Military Deaths",
+    "The Glass Palace That Drew Six Million Visitors",
 }
 
 
