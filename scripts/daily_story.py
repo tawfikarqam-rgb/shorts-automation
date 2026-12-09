@@ -515,6 +515,67 @@ business_stories.extend([
      "Home Depot first store historic;Home Depot warehouse store aisles;home improvement tools retail shelves"),
 ])
 
+# Newly reviewed History Shorts sources (December 2026):
+# H4 longitude watch: https://www.rmg.co.uk/collections/objects/rmgc-object-79142
+# Magna Carta timeline: https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/
+# Apollo 13 mission history: https://www.nasa.gov/missions/apollo/apollo-13-mission-details/
+# Lewis chessmen: https://www.nms.ac.uk/discover-catalogue/the-story-of-the-lewis-chess-pieces
+# Mary Anning fossils: https://www.nhm.ac.uk/discover/mary-anning-fossils.html
+# John Snow cholera map: https://wellcomecollection.org/works/uxgfjt62
+# Mohenjo-daro: https://whc.unesco.org/en/list/138/
+# Ashmolean Museum history: https://www.ashmolean.org/history-ashmolean
+# Diamond Sutra: https://idp.bl.uk/discover/learning/dunhuang/collection-items/cave-17-the-library-cave/
+# Fayum portraits: https://www.namuseum.gr/en/collection/fayum-portraits/
+# London Beer Flood: https://www.londonmuseum.org.uk/collections/v/object-495073/talliss-london-street-views-no-53-tottenham-court-road-division-3/
+# Penny Black: https://about.usps.com/who/profile/history/stamps-postcards.htm
+# Florence Nightingale's data visualisation: https://academic.oup.com/jrssig/article/17/2/26/7029585
+# Great Exhibition: https://www.vam.ac.uk/articles/the-great-exhibition-of-1851
+
+history_stories.extend([
+    ("The Watch That Helped Ships Find Their Longitude",
+     "How could sailors find longitude when land disappeared? John Harrison spent decades developing clocks that could keep accurate time at sea, where motion and changing temperatures challenged ordinary timepieces. His H4, completed in 1759, was a remarkably precise marine watch and performed well in sea trials. Knowing the time at a reference location helped navigators calculate longitude. Harrison’s solution was ingenious, but recognition and payment from the authorities came slowly. It changed navigation for generations.",
+     "John Harrison H4 marine chronometer;H4 longitude watch Royal Museums Greenwich;18th century navigation instruments"),
+    ("Magna Carta Was Cancelled Just Weeks After It Was Sealed",
+     "A famous charter was cancelled weeks after it was sealed. In June 1215, King John agreed to Magna Carta after pressure from rebellious barons. The charter set limits on royal power and promised certain legal protections, but it did not end the conflict. In August, Pope Innocent III annulled it, and civil war followed. The document survived because later rulers reissued revised versions, giving it a much longer life than its first agreement and preserving its legacy for later generations.",
+     "Magna Carta 1215 original parchment;King John Runnymede Magna Carta;National Archives Magna Carta document"),
+    ("A Moon Landing Mission Became a Fight to Get Home",
+     "A Moon landing mission suddenly became a rescue operation. In April 1970, an oxygen tank failure aboard Apollo 13 damaged the spacecraft and left the crew without normal power and water supplies. The lunar landing was abandoned. The astronauts used the Lunar Module as a temporary lifeboat while mission controllers worked through new procedures to conserve power and other resources. Apollo 13 returned safely, becoming a famous example of engineering under pressure and teamwork under extreme conditions.",
+     "Apollo 13 spacecraft mission NASA;Apollo 13 Lunar Module Aquarius;Apollo 13 crew recovery 1970"),
+    ("The Medieval Chess Pieces Buried on a Scottish Island",
+     "A hidden medieval treasure left one question unanswered. The Lewis hoard, discovered on the Isle of Lewis and exhibited in 1831, contained 93 gaming pieces, including figures from several chess sets. Most were carved from walrus ivory, probably in Norway in the late twelfth or early thirteenth century. Their expressive faces and detailed clothing reveal a world linked by trade across the North Atlantic. The person who buried them remains unknown, as does the reason they were hidden.",
+     "Lewis chessmen walrus ivory National Museums Scotland;Uig Isle of Lewis chessmen hoard;medieval Norse chess pieces closeup"),
+    ("The Teenager Who Unearthed a Giant Sea Reptile",
+     "A strange fossil skull changed one teenager's life. In 1811, Joseph Anning found the skull of an enormous marine reptile near Lyme Regis. His younger sister Mary later uncovered the rest of the skeleton, working carefully through the rock over many months. The specimen became one of the first largely complete ichthyosaurs to be scientifically described. Mary went on to make other major fossil discoveries, despite having little formal education and receiving limited recognition during her lifetime.",
+     "Mary Anning ichthyosaur fossil Natural History Museum;Lyme Regis Jurassic Coast fossils;Mary Anning fossil hunter portrait"),
+    ("The Map That Helped Track a Cholera Outbreak",
+     "One London doctor used a map to challenge a deadly theory. During the 1854 cholera outbreak in Soho, John Snow marked where victims lived and noticed a concentration around a public water pump on Broad Street. He argued that contaminated water, not poisonous air, was spreading the illness. The pump handle was removed after his recommendation, although the outbreak was already declining. His investigation became an influential example of using geography and evidence to understand disease.",
+     "John Snow 1854 cholera map Broad Street;Broad Street pump Soho cholera history;John Snow epidemiology map"),
+    ("The Ancient City With Drains Beneath Its Streets",
+     "This ancient city had street drains thousands of years ago. Mohenjo-daro was built largely with baked bricks, and many homes connected to covered drainage channels running beside carefully planned streets. The city also had public structures, including the famous Great Bath. Archaeologists still debate aspects of its political and social organization, but its urban planning shows that sophisticated sanitation existed long before modern cities. Its remains were brought to wider attention after the site was identified in 1922.",
+     "Mohenjo-daro ancient city aerial ruins;Mohenjo-daro drainage brick streets;Mohenjo-daro Great Bath UNESCO"),
+    ("The Museum That Opened to the Public in 1683",
+     "One of the world's earliest university museums began with a private collection. Elias Ashmole gave his collection to the University of Oxford in 1682, and the Ashmolean Museum opened the following year. It became Britain's first public museum and the world's first university museum. Visitors could encounter objects gathered from many cultures and fields of knowledge, reflecting the curiosity of the seventeenth century. The collection has changed greatly since then, but the idea of a museum open to the public endured.",
+     "Ashmolean Museum Oxford original building;Elias Ashmole portrait;Ashmolean Museum historic collections gallery"),
+    ("The Printed Scroll Dated to the Year 868",
+     "A five-metre-long book scroll carries a date more than a thousand years old. The Diamond Sutra was printed in China using carved wooden blocks, and its closing note records that it was made on 11 May 868. It was discovered in the Library Cave near Dunhuang, alongside thousands of manuscripts and other documents. The scroll is recognized as the earliest dated printed book to survive complete. Its careful printing shows that the technology was already highly developed.",
+     "Diamond Sutra 868 British Library scroll;Dunhuang Library Cave manuscripts;Diamond Sutra woodblock printed frontispiece"),
+    ("The Painted Faces That Preserved Roman-Egyptian Lives",
+     "Ancient painted faces still stare out from Egyptian mummies. Known as Fayum portraits, they were made in Roman Egypt, especially between the first and third centuries AD. The portraits show men, women, and children with individual hairstyles, clothing, and expressions. They were painted on wooden panels and placed over the faces of mummies. The images combine artistic traditions from different cultures living in Egypt under Roman rule, preserving glimpses of people who lived nearly two thousand years ago.",
+     "Fayum mummy portraits Roman Egypt;Hawara mummy portraits Petrie Museum;ancient Egyptian painted mummy portrait"),
+    ("London's Beer Flood Came From a Broken Brewery Vat",
+     "A brewery accident sent beer rushing through a London neighborhood. In October 1814, a huge vat at the Meux and Company brewery ruptured, damaging other containers and sending beer into nearby streets and homes in St Giles. The flood overwhelmed parts of the crowded neighborhood and became one of the strangest industrial disasters in British history. It was not a festival or a prank: the accident exposed the risks of enormous storage vessels operating beside densely populated homes.",
+     "London Beer Flood 1814 brewery illustration;Meux Horse Shoe Brewery vat 1814;St Giles London 19th century streets"),
+    ("The Stamp That Changed How the World Sent Letters",
+     "A tiny black stamp changed who paid to send letters. Britain changed its postal system in 1840 by introducing adhesive stamps that let the sender pay in advance. The Penny Black carried a portrait of the young Queen Victoria and covered a standard one-penny letter. The reform made postage simpler and more predictable, helping mail become more accessible. A small printed label helped transform a service used across an expanding society and became a model for postal systems elsewhere.",
+     "Penny Black first postage stamp 1840;Queen Victoria Penny Black stamp closeup;historic British postage letter 1840"),
+    ("The Nurse Who Used a Diagram to Challenge Military Deaths",
+     "A nurse used a diagram to expose preventable deaths. During and after the Crimean War, Florence Nightingale gathered evidence about deaths in military hospitals and presented it in a circular diagram that made the scale of the problem easier to see. Her analysis showed that disease and poor sanitation accounted for many deaths, not only battlefield wounds. The graphic helped communicate why hospital reform mattered. Nightingale is remembered as a nurse, but she also understood how clear data could influence decision-makers.",
+     "Florence Nightingale polar area diagram Crimean War;Florence Nightingale nurse portrait;Nightingale rose diagram original"),
+    ("The Glass Palace That Drew Six Million Visitors",
+     "A giant glass building turned a London exhibition into a global spectacle. The Great Exhibition opened in Hyde Park in 1851, displaying inventions, manufactured goods, and cultural objects from around the world inside the Crystal Palace. The event ran for five and a half months and welcomed more than six million people. The temporary structure was later dismantled and rebuilt in south London, where it became a popular landmark before a fire destroyed it in 1936.",
+     "Crystal Palace Great Exhibition 1851 interior;Joseph Paxton Crystal Palace Hyde Park;Great Exhibition 1851 historic crowd")
+])
+
 channel = os.environ.get("CHANNEL_NAME", "history").strip().lower()
 if channel not in ("history", "business"):
     raise SystemExit("CHANNEL_NAME must be history or business")
