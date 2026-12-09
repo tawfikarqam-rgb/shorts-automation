@@ -835,7 +835,7 @@
       "published_at": "2026-12-08T20:28:23.923959+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Software Company That Sold Business Tools Over the Internet",
       "topic_key": "the software company that sold business tools over the internet",
       "script": "Salesforce launched in 1999 with customer-relationship-management software delivered over the internet, reducing the need for customers to install and maintain traditional on-premises systems. The subscription model made the service accessible through a browser and helped popularize software as a service. The shift did not remove every IT cost, but it changed how businesses bought, updated, and paid for enterprise software.",
@@ -846,7 +846,8 @@
       "run_number": "121",
       "run_attempt": "1",
       "created_at": "2026-12-09T14:56:53.812313+00:00",
-      "video_id": null
+      "video_id": "a9vwSQ01pRE",
+      "published_at": "2026-12-09T14:56:58.408718+00:00"
     }
   ]
 }
