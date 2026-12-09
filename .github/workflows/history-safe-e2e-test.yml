@@ -44,10 +44,10 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/daily_story.py
-          test -n "$STORY_TOPIC"
-          test -n "$VIDEO_SCRIPT"
-          test -n "$IMAGE_SEARCHES"
-          echo "SELECTED_HISTORY_STORY=$STORY_TOPIC"
+          grep -q '^STORY_TOPIC=' "$GITHUB_ENV"
+          grep -q '^VIDEO_SCRIPT<<' "$GITHUB_ENV"
+          grep -q '^IMAGE_SEARCHES=' "$GITHUB_ENV"
+          grep '^STORY_TOPIC=' "$GITHUB_ENV"
           echo "SAFE_STORY_SELECTION=PASS"
       - name: Set up uv
         uses: astral-sh/setup-uv@v5
