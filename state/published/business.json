@@ -65,7 +65,8 @@
     "The Food Storage Business Built on Demonstrations",
     "The Open Software Platform That Helped Android Spread",
     "The Marketplace That Made Buyer Feedback Part of Trust",
-    "The Company That Made Home Improvement a Warehouse Experience"
+    "The Company That Made Home Improvement a Warehouse Experience",
+    "The Software Company That Sold Business Tools Over the Internet"
   ],
   "entries": [
     {
@@ -832,6 +833,20 @@
       "created_at": "2026-12-08T20:28:18.629273+00:00",
       "video_id": "HNDWwmDbQMM",
       "published_at": "2026-12-08T20:28:23.923959+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Software Company That Sold Business Tools Over the Internet",
+      "topic_key": "the software company that sold business tools over the internet",
+      "script": "Salesforce launched in 1999 with customer-relationship-management software delivered over the internet, reducing the need for customers to install and maintain traditional on-premises systems. The subscription model made the service accessible through a browser and helped popularize software as a service. The shift did not remove every IT cost, but it changed how businesses bought, updated, and paid for enterprise software.",
+      "script_sha256": "5068d6532a108840018cde18811cd9d60500ee30689a38d08306491c9010ad5d",
+      "video_sha256": "965e5024f7ce973fd8e07c0df25856eb6998cad5ca40fd414839495731afb53f",
+      "seed_topic": "The Software Company That Sold Business Tools Over the Internet",
+      "run_id": "48328260448",
+      "run_number": "121",
+      "run_attempt": "1",
+      "created_at": "2026-12-09T14:56:53.812313+00:00",
+      "video_id": null
     }
   ]
 }
