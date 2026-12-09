@@ -65,7 +65,8 @@
     "The Ship Burial Found at Sutton Hoo",
     "The Map Projection That Changed Navigation",
     "The Railroad That Joined America's Coasts",
-    "The Flight Across the Atlantic That Came Before Lindbergh"
+    "The Flight Across the Atlantic That Came Before Lindbergh",
+    "The Palace Complex Beneath Crete's Olive Groves"
   ],
   "entries": [
     {
@@ -832,6 +833,20 @@
       "created_at": "2026-12-08T20:29:25.705103+00:00",
       "video_id": "ZQFAjFf_kic",
       "published_at": "2026-12-08T20:29:29.912694+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Palace Complex Beneath Crete's Olive Groves",
+      "topic_key": "the palace complex beneath crete s olive groves",
+      "script": "Crete's famous palace was rebuilt and changed over many centuries. At Knossos, archaeologists uncovered storerooms, courtyards, staircases, and vivid wall paintings linked to Minoan civilization. The complex was not built all at once: the site was adapted through different periods, leaving layers of architecture and use. Those remains offer clues about administration, art, trade, and everyday life in Bronze Age Crete. The real story is a living complex that evolved, not a single palace frozen in time.",
+      "script_sha256": "8eb15aecbe0ebb49eb4b363d31348ba2e65d7642871c677c88b698b41ce60dd1",
+      "video_sha256": "9606cbf7bf2a374ba5655e2452473e723c3e61856e9545a1d02200aba3a697f7",
+      "seed_topic": "The Palace Complex Beneath Crete's Olive Groves",
+      "run_id": "48328260448",
+      "run_number": "121",
+      "run_attempt": "1",
+      "created_at": "2026-12-09T15:02:15.259469+00:00",
+      "video_id": null
     }
   ]
 }
