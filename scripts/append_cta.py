@@ -59,6 +59,12 @@ def main():
         video = Path("../output/final_short.mp4").resolve()
     if CHANNEL not in LABELS:
         raise ValueError(f"Unsupported channel: {CHANNEL}")
+    if CHANNEL == "history":
+        if not video.is_file() or video.stat().st_size == 0:
+            raise FileNotFoundError(f"Rendered Short not found: {video}")
+        print("CTA_OUTRO=SKIPPED_HISTORY")
+        print("CTA_REASON=Preserve the story payoff and avoid the generic outro")
+        return
     if not video.is_file() or video.stat().st_size == 0:
         raise FileNotFoundError(f"Rendered Short not found: {video}")
     question = QUESTION or (
