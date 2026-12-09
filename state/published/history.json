@@ -66,7 +66,8 @@
     "The Map Projection That Changed Navigation",
     "The Railroad That Joined America's Coasts",
     "The Flight Across the Atlantic That Came Before Lindbergh",
-    "The Palace Complex Beneath Crete's Olive Groves"
+    "The Palace Complex Beneath Crete's Olive Groves",
+    "The Watch That Helped Ships Find Their Longitude"
   ],
   "entries": [
     {
@@ -848,6 +849,20 @@
       "created_at": "2026-12-09T15:02:15.259469+00:00",
       "video_id": "y8Bq99dAS3M",
       "published_at": "2026-12-09T15:02:20.481425+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Watch That Helped Ships Find Their Longitude",
+      "topic_key": "the watch that helped ships find their longitude",
+      "script": "How could sailors find longitude when land disappeared? John Harrison spent decades developing clocks that could keep accurate time at sea, where motion and changing temperatures challenged ordinary timepieces. His H4, completed in 1759, was a remarkably precise marine watch and performed well in sea trials. Knowing the time at a reference location helped navigators calculate longitude. Harrison’s solution was ingenious, but recognition and payment from the authorities came slowly. It changed navigation for generations.",
+      "script_sha256": "1d2186f24c48e6e6b96a02b4421c8ff7b4c8327e2650c6de8174aba240a5c82d",
+      "video_sha256": "5c3ee337d8bcb6f2025aabf6b22ea82098139e00aa0f7ed7592f81c7b0627797",
+      "seed_topic": "The Watch That Helped Ships Find Their Longitude",
+      "run_id": "48430471687",
+      "run_number": "122",
+      "run_attempt": "1",
+      "created_at": "2026-12-09T23:36:52.248045+00:00",
+      "video_id": null
     }
   ]
 }
