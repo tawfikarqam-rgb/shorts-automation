@@ -883,7 +883,7 @@
       "published_at": "2026-12-11T01:44:33.556649+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Grocery Model Built Around Fewer Choices",
       "topic_key": "the grocery model built around fewer choices",
       "script": "Aldi built its discount grocery model around a limited selection of products, efficient store layouts, and a high share of private-label goods. Fewer items can simplify purchasing, stocking, and inventory management while helping keep prices competitive. The trade-off is that shoppers may find less variety than in a full-range supermarket. The model shows how reducing complexity can become a competitive advantage.",
@@ -894,7 +894,8 @@
       "run_number": "124",
       "run_attempt": "1",
       "created_at": "2026-12-12T01:36:42.125419+00:00",
-      "video_id": null
+      "video_id": "E2tCJGsanvU",
+      "published_at": "2026-12-12T01:36:46.063957+00:00"
     }
   ]
 }
