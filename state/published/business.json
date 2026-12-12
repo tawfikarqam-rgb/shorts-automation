@@ -68,7 +68,8 @@
     "The Company That Made Home Improvement a Warehouse Experience",
     "The Software Company That Sold Business Tools Over the Internet",
     "The Retailer That Made Distribution a Competitive Weapon",
-    "The Brand Strategy That Made Mickey Mouse More Than a Character"
+    "The Brand Strategy That Made Mickey Mouse More Than a Character",
+    "The Grocery Model Built Around Fewer Choices"
   ],
   "entries": [
     {
@@ -880,6 +881,20 @@
       "created_at": "2026-12-11T01:44:28.515795+00:00",
       "video_id": "ePzcNxZDWQ8",
       "published_at": "2026-12-11T01:44:33.556649+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Grocery Model Built Around Fewer Choices",
+      "topic_key": "the grocery model built around fewer choices",
+      "script": "Aldi built its discount grocery model around a limited selection of products, efficient store layouts, and a high share of private-label goods. Fewer items can simplify purchasing, stocking, and inventory management while helping keep prices competitive. The trade-off is that shoppers may find less variety than in a full-range supermarket. The model shows how reducing complexity can become a competitive advantage.",
+      "script_sha256": "cfe97f0f49b539202db72d9d2d5ca55972f5e671dcbc340e93773e6c8b764ef8",
+      "video_sha256": "642b920d8fd672202b9d4fae924c8a8e05d48d04121123922d88584eb698b6f6",
+      "seed_topic": "The Grocery Model Built Around Fewer Choices",
+      "run_id": "48913155979",
+      "run_number": "124",
+      "run_attempt": "1",
+      "created_at": "2026-12-12T01:36:42.125419+00:00",
+      "video_id": null
     }
   ]
 }
