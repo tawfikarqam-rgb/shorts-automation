@@ -68,7 +68,8 @@
     "The Flight Across the Atlantic That Came Before Lindbergh",
     "The Palace Complex Beneath Crete's Olive Groves",
     "The Watch That Helped Ships Find Their Longitude",
-    "The Ancient City With Drains Beneath Its Streets"
+    "The Ancient City With Drains Beneath Its Streets",
+    "The Nurse Who Used a Diagram to Challenge Military Deaths"
   ],
   "entries": [
     {
@@ -880,6 +881,20 @@
       "created_at": "2026-12-11T01:36:46.479146+00:00",
       "video_id": "CtRz0rKAeWU",
       "published_at": "2026-12-11T01:36:51.284046+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Nurse Who Used a Diagram to Challenge Military Deaths",
+      "topic_key": "the nurse who used a diagram to challenge military deaths",
+      "script": "A nurse used a diagram to expose preventable deaths. During and after the Crimean War, Florence Nightingale gathered evidence about deaths in military hospitals and presented it in a circular diagram that made the scale of the problem easier to see. Her analysis showed that disease and poor sanitation accounted for many deaths, not only battlefield wounds. The graphic helped communicate why hospital reform mattered. Nightingale is remembered as a nurse, but she also understood how clear data could influence decision-makers.",
+      "script_sha256": "487b98aebe475844cd5cdfd08d551798fafaea1dfb2e87b974587c63c41c1f55",
+      "video_sha256": "e1e7d71766cc042c04be12c48158674ac2d9030e8d77782b69b1784576c7cf09",
+      "seed_topic": "The Nurse Who Used a Diagram to Challenge Military Deaths",
+      "run_id": "48913155979",
+      "run_number": "124",
+      "run_attempt": "1",
+      "created_at": "2026-12-12T01:42:29.353243+00:00",
+      "video_id": null
     }
   ]
 }
