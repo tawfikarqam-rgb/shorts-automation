@@ -69,7 +69,8 @@
     "The Palace Complex Beneath Crete's Olive Groves",
     "The Watch That Helped Ships Find Their Longitude",
     "The Ancient City With Drains Beneath Its Streets",
-    "The Nurse Who Used a Diagram to Challenge Military Deaths"
+    "The Nurse Who Used a Diagram to Challenge Military Deaths",
+    "The Underground Railway That Changed London"
   ],
   "entries": [
     {
@@ -896,6 +897,20 @@
       "created_at": "2026-12-12T01:42:29.353243+00:00",
       "video_id": "_gEjvPwzkes",
       "published_at": "2026-12-12T01:42:34.470863+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Underground Railway That Changed London",
+      "topic_key": "the underground railway that changed london",
+      "script": "London's first underground trains ran on steam, beneath crowded streets. When the Metropolitan Railway opened in 1863, steam locomotives carried passengers through tunnels and cuttings under the city. The line was designed to connect central districts with major railway terminals and ease street congestion. Smoke and heat made the early underground journey very different from today's Tube, but the experiment worked and later expanded. It helped inspire urban rail systems around the world. The modern metro began with a surprisingly smoky ride.",
+      "script_sha256": "5588646f6e02ebd184439e2d1695feac13d3639e2f8876ac825023f3ea4d528b",
+      "video_sha256": "125f8c2233f9f9e55236e4fa84df26346140c106117bae89e74c563f7fb739ae",
+      "seed_topic": "The Underground Railway That Changed London",
+      "run_id": "49043651713",
+      "run_number": "125",
+      "run_attempt": "1",
+      "created_at": "2026-12-13T00:17:31.748802+00:00",
+      "video_id": null
     }
   ]
 }
