@@ -931,7 +931,7 @@
       "published_at": "2026-12-13T23:52:40.723464+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Museum That Opened to the Public in 1683",
       "topic_key": "the museum that opened to the public in 1683",
       "script": "One of the world's earliest university museums began with a private collection. Elias Ashmole gave his collection to the University of Oxford in 1682, and the Ashmolean Museum opened the following year. It became Britain's first public museum and the world's first university museum. Visitors could encounter objects gathered from many cultures and fields of knowledge, reflecting the curiosity of the seventeenth century. The collection has changed greatly since then, but the idea of a museum open to the public endured.",
@@ -942,7 +942,8 @@
       "run_number": "127",
       "run_attempt": "1",
       "created_at": "2026-12-15T05:05:25.310350+00:00",
-      "video_id": null
+      "video_id": "9TnzD7GJX64",
+      "published_at": "2026-12-15T05:05:29.402624+00:00"
     }
   ]
 }
