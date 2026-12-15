@@ -71,7 +71,8 @@
     "The Ancient City With Drains Beneath Its Streets",
     "The Nurse Who Used a Diagram to Challenge Military Deaths",
     "The Underground Railway That Changed London",
-    "The Walls That Protected Constantinople for Centuries"
+    "The Walls That Protected Constantinople for Centuries",
+    "The Museum That Opened to the Public in 1683"
   ],
   "entries": [
     {
@@ -928,6 +929,20 @@
       "created_at": "2026-12-13T23:52:35.623705+00:00",
       "video_id": "2IP_kNy0WcU",
       "published_at": "2026-12-13T23:52:40.723464+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Museum That Opened to the Public in 1683",
+      "topic_key": "the museum that opened to the public in 1683",
+      "script": "One of the world's earliest university museums began with a private collection. Elias Ashmole gave his collection to the University of Oxford in 1682, and the Ashmolean Museum opened the following year. It became Britain's first public museum and the world's first university museum. Visitors could encounter objects gathered from many cultures and fields of knowledge, reflecting the curiosity of the seventeenth century. The collection has changed greatly since then, but the idea of a museum open to the public endured.",
+      "script_sha256": "ec283fae5925eacb45f4c90ebf98589c1c1b57d98d6b51135861f730e7a402f3",
+      "video_sha256": "1de8cdf8511b913689eeee04f51ed9d342fb4c322b3743f877c0fcdf919a4541",
+      "seed_topic": "The Museum That Opened to the Public in 1683",
+      "run_id": "49467773716",
+      "run_number": "127",
+      "run_attempt": "1",
+      "created_at": "2026-12-15T05:05:25.310350+00:00",
+      "video_id": null
     }
   ]
 }
