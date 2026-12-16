@@ -73,7 +73,8 @@
     "The Underground Railway That Changed London",
     "The Walls That Protected Constantinople for Centuries",
     "The Museum That Opened to the Public in 1683",
-    "Angkor's Reservoirs Supported a Vast City"
+    "Angkor's Reservoirs Supported a Vast City",
+    "The First Modern Olympic Games Returned to Athens"
   ],
   "entries": [
     {
@@ -960,6 +961,20 @@
       "created_at": "2026-12-16T03:55:01.544191+00:00",
       "video_id": "aKO-pGbrgl4",
       "published_at": "2026-12-16T03:55:06.021171+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The First Modern Olympic Games Returned to Athens",
+      "topic_key": "the first modern olympic games returned to athens",
+      "script": "The modern Olympics began as a revival, not a simple return. In 1896, athletes from a relatively small group of countries competed in events including athletics, cycling, gymnastics, swimming, and wrestling. The organizers drew inspiration from ancient Greek competition while creating a new international sporting event shaped by nineteenth-century institutions. The first modern Games helped establish a tradition that would grow dramatically. Their beginning was smaller, more experimental, and more modern than the name suggests.",
+      "script_sha256": "9cf49039b2f0113865b285fad6b6c95e23280cde01f5322d3ab93f7a542b2e6e",
+      "video_sha256": "9cb94189b8b2a610095a1ef66aa6372ad656abdb70094fac644faa86dfc9dbc8",
+      "seed_topic": "The First Modern Olympic Games Returned to Athens",
+      "run_id": "49877895656",
+      "run_number": "129",
+      "run_attempt": "1",
+      "created_at": "2026-12-16T18:59:26.553323+00:00",
+      "video_id": null
     }
   ]
 }
