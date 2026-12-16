@@ -73,7 +73,8 @@
     "The Marketing Campaign That Put a Chipmaker Inside the PC",
     "The Coffee Chain That Put Rewards on a Phone",
     "The App Store That Changed How Software Reached Phones",
-    "The Handheld Game Console That Lasted for Years"
+    "The Handheld Game Console That Lasted for Years",
+    "The Consumer Goods Company That Helped Popularize Brand Management"
   ],
   "entries": [
     {
@@ -960,6 +961,20 @@
       "created_at": "2026-12-16T03:53:04.849551+00:00",
       "video_id": "XewWlAi7_qs",
       "published_at": "2026-12-16T03:53:09.751344+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Consumer Goods Company That Helped Popularize Brand Management",
+      "topic_key": "the consumer goods company that helped popularize brand management",
+      "script": "Procter & Gamble developed a brand-management approach in which individual products and brands could be managed with distinct strategies, marketing, and performance goals. This helped large consumer-goods portfolios address different customer needs without treating every product as interchangeable. Brand management later became common across many industries. The lesson is that a company can organize around customer-facing brands as well as factories and product categories.",
+      "script_sha256": "ca2c5dd164c7a3e4f2b8dd36d4668a1f10abf3ff4432978f1e8e25366db067c9",
+      "video_sha256": "6ae87459f57856e006af4a2ead872717c8e8e5d998323e71af63d946109556c0",
+      "seed_topic": "The Consumer Goods Company That Helped Popularize Brand Management",
+      "run_id": "49877895656",
+      "run_number": "129",
+      "run_attempt": "1",
+      "created_at": "2026-12-16T18:59:54.298244+00:00",
+      "video_id": null
     }
   ]
 }
