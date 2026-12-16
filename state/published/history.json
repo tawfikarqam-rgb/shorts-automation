@@ -72,7 +72,8 @@
     "The Nurse Who Used a Diagram to Challenge Military Deaths",
     "The Underground Railway That Changed London",
     "The Walls That Protected Constantinople for Centuries",
-    "The Museum That Opened to the Public in 1683"
+    "The Museum That Opened to the Public in 1683",
+    "Angkor's Reservoirs Supported a Vast City"
   ],
   "entries": [
     {
@@ -944,6 +945,20 @@
       "created_at": "2026-12-15T05:05:25.310350+00:00",
       "video_id": "9TnzD7GJX64",
       "published_at": "2026-12-15T05:05:29.402624+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "Angkor's Reservoirs Supported a Vast City",
+      "topic_key": "angkor s reservoirs supported a vast city",
+      "script": "A vast Cambodian city depended on an enormous network of reservoirs. Around Angkor, canals, embankments, ponds, and huge reservoirs called barays stored and moved water across the landscape. This system supported a large urban and agricultural region, but it also required maintenance and coordination. Researchers still debate how climate shifts, infrastructure management, and political change contributed to Angkor's later transformation. The mystery is not simply why the city declined; it is how its water system helped sustain such a remarkable civilization.",
+      "script_sha256": "75f63fe406c7fa884e3fe60f3c0ce354931d47dec9e106a0d9a8129b2edee93e",
+      "video_sha256": "6aaff446279cd31ba4704a366bf1ca0fc3a8861c90b2c5d944ffdabfc9b40005",
+      "seed_topic": "Angkor's Reservoirs Supported a Vast City",
+      "run_id": "49712284698",
+      "run_number": "128",
+      "run_attempt": "1",
+      "created_at": "2026-12-16T03:55:01.544191+00:00",
+      "video_id": null
     }
   ]
 }
