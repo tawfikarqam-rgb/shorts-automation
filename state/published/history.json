@@ -963,7 +963,7 @@
       "published_at": "2026-12-16T03:55:06.021171+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The First Modern Olympic Games Returned to Athens",
       "topic_key": "the first modern olympic games returned to athens",
       "script": "The modern Olympics began as a revival, not a simple return. In 1896, athletes from a relatively small group of countries competed in events including athletics, cycling, gymnastics, swimming, and wrestling. The organizers drew inspiration from ancient Greek competition while creating a new international sporting event shaped by nineteenth-century institutions. The first modern Games helped establish a tradition that would grow dramatically. Their beginning was smaller, more experimental, and more modern than the name suggests.",
@@ -974,7 +974,8 @@
       "run_number": "129",
       "run_attempt": "1",
       "created_at": "2026-12-16T18:59:26.553323+00:00",
-      "video_id": null
+      "video_id": "Iv7K9CqqCqI",
+      "published_at": "2026-12-16T18:59:30.332717+00:00"
     }
   ]
 }
