@@ -963,7 +963,7 @@
       "published_at": "2026-12-16T03:53:09.751344+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Consumer Goods Company That Helped Popularize Brand Management",
       "topic_key": "the consumer goods company that helped popularize brand management",
       "script": "Procter & Gamble developed a brand-management approach in which individual products and brands could be managed with distinct strategies, marketing, and performance goals. This helped large consumer-goods portfolios address different customer needs without treating every product as interchangeable. Brand management later became common across many industries. The lesson is that a company can organize around customer-facing brands as well as factories and product categories.",
@@ -974,7 +974,8 @@
       "run_number": "129",
       "run_attempt": "1",
       "created_at": "2026-12-16T18:59:54.298244+00:00",
-      "video_id": null
+      "video_id": "7o7QBqvgp84",
+      "published_at": "2026-12-16T18:59:58.857384+00:00"
     }
   ]
 }
