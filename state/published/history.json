@@ -74,7 +74,8 @@
     "The Walls That Protected Constantinople for Centuries",
     "The Museum That Opened to the Public in 1683",
     "Angkor's Reservoirs Supported a Vast City",
-    "The First Modern Olympic Games Returned to Athens"
+    "The First Modern Olympic Games Returned to Athens",
+    "The Painted Faces That Preserved Roman-Egyptian Lives"
   ],
   "entries": [
     {
@@ -976,6 +977,20 @@
       "created_at": "2026-12-16T18:59:26.553323+00:00",
       "video_id": "Iv7K9CqqCqI",
       "published_at": "2026-12-16T18:59:30.332717+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Painted Faces That Preserved Roman-Egyptian Lives",
+      "topic_key": "the painted faces that preserved roman egyptian lives",
+      "script": "Ancient painted faces still stare out from Egyptian mummies. Known as Fayum portraits, they were made in Roman Egypt, especially between the first and third centuries AD. The portraits show men, women, and children with individual hairstyles, clothing, and expressions. They were painted on wooden panels and placed over the faces of mummies. The images combine artistic traditions from different cultures living in Egypt under Roman rule, preserving glimpses of people who lived nearly two thousand years ago.",
+      "script_sha256": "fb82210bfe45df56712faa491a3bd2964f3b4e47f344910c54924d7010901785",
+      "video_sha256": "a79e4449d68d79de5763cc2b5340857e1ddc9336017d32dc98824b1a2bad2dab",
+      "seed_topic": "The Painted Faces That Preserved Roman-Egyptian Lives",
+      "run_id": "50083259632",
+      "run_number": "130",
+      "run_attempt": "1",
+      "created_at": "2026-12-17T15:10:59.751520+00:00",
+      "video_id": null
     }
   ]
 }
