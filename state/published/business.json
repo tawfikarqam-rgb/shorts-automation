@@ -74,7 +74,8 @@
     "The Coffee Chain That Put Rewards on a Phone",
     "The App Store That Changed How Software Reached Phones",
     "The Handheld Game Console That Lasted for Years",
-    "The Consumer Goods Company That Helped Popularize Brand Management"
+    "The Consumer Goods Company That Helped Popularize Brand Management",
+    "The Hybrid Car That Helped Make Electrification Mainstream"
   ],
   "entries": [
     {
@@ -976,6 +977,20 @@
       "created_at": "2026-12-16T18:59:54.298244+00:00",
       "video_id": "7o7QBqvgp84",
       "published_at": "2026-12-16T18:59:58.857384+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Hybrid Car That Helped Make Electrification Mainstream",
+      "topic_key": "the hybrid car that helped make electrification mainstream",
+      "script": "Toyota introduced the Prius in Japan in 1997 and later expanded it internationally. Its hybrid system combined a gasoline engine with an electric motor, allowing the car to use energy more efficiently in many driving conditions. The Prius did not make every trip emission-free, but it helped make hybrid technology familiar to mass-market buyers and encouraged other automakers to develop alternatives.",
+      "script_sha256": "6b00119f1d5283a41f24451b0b01c093eb5001c9fe712c830eefa7ce164e6082",
+      "video_sha256": "1ffecaad1b362877930946bd1f5a185e3b78caf1e0d942a313a506b0e1aefcdf",
+      "seed_topic": "The Hybrid Car That Helped Make Electrification Mainstream",
+      "run_id": "50083259632",
+      "run_number": "130",
+      "run_attempt": "1",
+      "created_at": "2026-12-17T15:09:04.995860+00:00",
+      "video_id": null
     }
   ]
 }
