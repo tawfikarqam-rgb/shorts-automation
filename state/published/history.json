@@ -979,7 +979,7 @@
       "published_at": "2026-12-16T18:59:30.332717+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Painted Faces That Preserved Roman-Egyptian Lives",
       "topic_key": "the painted faces that preserved roman egyptian lives",
       "script": "Ancient painted faces still stare out from Egyptian mummies. Known as Fayum portraits, they were made in Roman Egypt, especially between the first and third centuries AD. The portraits show men, women, and children with individual hairstyles, clothing, and expressions. They were painted on wooden panels and placed over the faces of mummies. The images combine artistic traditions from different cultures living in Egypt under Roman rule, preserving glimpses of people who lived nearly two thousand years ago.",
@@ -990,7 +990,8 @@
       "run_number": "130",
       "run_attempt": "1",
       "created_at": "2026-12-17T15:10:59.751520+00:00",
-      "video_id": null
+      "video_id": "HgA55J4rW-U",
+      "published_at": "2026-12-17T15:11:04.157203+00:00"
     }
   ]
 }
