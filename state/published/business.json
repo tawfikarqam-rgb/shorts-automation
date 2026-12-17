@@ -75,7 +75,8 @@
     "The App Store That Changed How Software Reached Phones",
     "The Handheld Game Console That Lasted for Years",
     "The Consumer Goods Company That Helped Popularize Brand Management",
-    "The Hybrid Car That Helped Make Electrification Mainstream"
+    "The Hybrid Car That Helped Make Electrification Mainstream",
+    "The Toy Studio That Turned Storyboards into a Production System"
   ],
   "entries": [
     {
@@ -992,6 +993,20 @@
       "created_at": "2026-12-17T15:09:04.995860+00:00",
       "video_id": "zKHfUk8kluc",
       "published_at": "2026-12-17T15:09:09.564225+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Toy Studio That Turned Storyboards into a Production System",
+      "topic_key": "the toy studio that turned storyboards into a production system",
+      "script": "Pixar developed a distinctive animation process that combined story development, computer graphics, and repeated review. Story teams use storyboards to test the structure and emotion of a film before expensive final production is complete. The process does not guarantee a hit, but it gives teams a way to discover problems early and revise the story. Creative businesses often depend on disciplined systems as much as inspiration.",
+      "script_sha256": "12498491f31f1fa28fbfd95d39db6c3dfabc0f35236273f7ebaa31fd07b5f8cf",
+      "video_sha256": "219ef8f61230b601a34ce5e28f14306e67ae8d5316694361a19e77ae97c74b97",
+      "seed_topic": "The Toy Studio That Turned Storyboards into a Production System",
+      "run_id": "50158582848",
+      "run_number": "131",
+      "run_attempt": "1",
+      "created_at": "2026-12-17T21:17:05.604429+00:00",
+      "video_id": null
     }
   ]
 }
