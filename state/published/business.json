@@ -995,7 +995,7 @@
       "published_at": "2026-12-17T15:09:09.564225+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Toy Studio That Turned Storyboards into a Production System",
       "topic_key": "the toy studio that turned storyboards into a production system",
       "script": "Pixar developed a distinctive animation process that combined story development, computer graphics, and repeated review. Story teams use storyboards to test the structure and emotion of a film before expensive final production is complete. The process does not guarantee a hit, but it gives teams a way to discover problems early and revise the story. Creative businesses often depend on disciplined systems as much as inspiration.",
@@ -1006,7 +1006,8 @@
       "run_number": "131",
       "run_attempt": "1",
       "created_at": "2026-12-17T21:17:05.604429+00:00",
-      "video_id": null
+      "video_id": "6PlM5k9j0j0",
+      "published_at": "2026-12-17T21:17:10.391506+00:00"
     }
   ]
 }
