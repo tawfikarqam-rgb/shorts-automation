@@ -1027,7 +1027,7 @@
       "published_at": "2026-12-18T15:03:23.279499+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Computer Service Amazon Built for Other Companies",
       "topic_key": "the computer service amazon built for other companies",
       "script": "Amazon Web Services launched in 2006 with services that let developers rent computing infrastructure instead of buying and maintaining all their own servers. The idea grew from capabilities Amazon had developed to operate its retail business. Cloud computing made it easier for startups and established companies to scale technology on demand, while shifting costs toward usage-based services. AWS became a major business in its own right.",
@@ -1038,7 +1038,8 @@
       "run_number": "133",
       "run_attempt": "1",
       "created_at": "2026-12-18T21:13:52.970431+00:00",
-      "video_id": null
+      "video_id": "owNo0zLIk8c",
+      "published_at": "2026-12-18T21:13:57.441351+00:00"
     }
   ]
 }
