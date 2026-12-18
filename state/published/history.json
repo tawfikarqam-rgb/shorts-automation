@@ -1027,7 +1027,7 @@
       "published_at": "2026-12-18T15:12:19.144793+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Scrolls That Survived in a Roman Villa",
       "topic_key": "the scrolls that survived in a roman villa",
       "script": "A volcano buried a library, leaving its scrolls too fragile to open. When Vesuvius erupted in AD 79, it buried Herculaneum and preserved the Villa of the Papyri beneath volcanic material. The library's carbonized papyrus scrolls cannot safely be unrolled by ordinary methods, but modern imaging can reveal layers and traces of writing inside them. Researchers are working to recover texts without physically opening the scrolls. An ancient library may still contain works the world has never read.",
@@ -1038,7 +1038,8 @@
       "run_number": "133",
       "run_attempt": "1",
       "created_at": "2026-12-18T21:13:44.027132+00:00",
-      "video_id": null
+      "video_id": "XYmMfUr6mbs",
+      "published_at": "2026-12-18T21:13:48.801140+00:00"
     }
   ]
 }
