@@ -77,7 +77,8 @@
     "The Consumer Goods Company That Helped Popularize Brand Management",
     "The Hybrid Car That Helped Make Electrification Mainstream",
     "The Toy Studio That Turned Storyboards into a Production System",
-    "The Retailer That Made Its Own Store Brand a Main Attraction"
+    "The Retailer That Made Its Own Store Brand a Main Attraction",
+    "The Computer Service Amazon Built for Other Companies"
   ],
   "entries": [
     {
@@ -1024,6 +1025,20 @@
       "created_at": "2026-12-18T15:03:18.999300+00:00",
       "video_id": "q-tAfIlk8pw",
       "published_at": "2026-12-18T15:03:23.279499+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Computer Service Amazon Built for Other Companies",
+      "topic_key": "the computer service amazon built for other companies",
+      "script": "Amazon Web Services launched in 2006 with services that let developers rent computing infrastructure instead of buying and maintaining all their own servers. The idea grew from capabilities Amazon had developed to operate its retail business. Cloud computing made it easier for startups and established companies to scale technology on demand, while shifting costs toward usage-based services. AWS became a major business in its own right.",
+      "script_sha256": "e99f63fb6c76b420589267869874863bb45de7b13b7de8be7aa2844fc41bc01b",
+      "video_sha256": "4384f2b0a8cd581366738917a99983acc9043ee27e49fa218f6d4bdffa41d3e9",
+      "seed_topic": "The Computer Service Amazon Built for Other Companies",
+      "run_id": "50388725627",
+      "run_number": "133",
+      "run_attempt": "1",
+      "created_at": "2026-12-18T21:13:52.970431+00:00",
+      "video_id": null
     }
   ]
 }
