@@ -1011,7 +1011,7 @@
       "published_at": "2026-12-17T21:17:25.432232+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Map That Helped Track a Cholera Outbreak",
       "topic_key": "the map that helped track a cholera outbreak",
       "script": "One London doctor used a map to challenge a deadly theory. During the 1854 cholera outbreak in Soho, John Snow marked where victims lived and noticed a concentration around a public water pump on Broad Street. He argued that contaminated water, not poisonous air, was spreading the illness. The pump handle was removed after his recommendation, although the outbreak was already declining. His investigation became an influential example of using geography and evidence to understand disease.",
@@ -1022,7 +1022,8 @@
       "run_number": "132",
       "run_attempt": "1",
       "created_at": "2026-12-18T15:12:14.824421+00:00",
-      "video_id": null
+      "video_id": "BvZJkyfc8PQ",
+      "published_at": "2026-12-18T15:12:19.144793+00:00"
     }
   ]
 }
