@@ -77,7 +77,8 @@
     "The First Modern Olympic Games Returned to Athens",
     "The Painted Faces That Preserved Roman-Egyptian Lives",
     "The Discovery of Tutankhamun's Tomb",
-    "The Map That Helped Track a Cholera Outbreak"
+    "The Map That Helped Track a Cholera Outbreak",
+    "The Scrolls That Survived in a Roman Villa"
   ],
   "entries": [
     {
@@ -1024,6 +1025,20 @@
       "created_at": "2026-12-18T15:12:14.824421+00:00",
       "video_id": "BvZJkyfc8PQ",
       "published_at": "2026-12-18T15:12:19.144793+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Scrolls That Survived in a Roman Villa",
+      "topic_key": "the scrolls that survived in a roman villa",
+      "script": "A volcano buried a library, leaving its scrolls too fragile to open. When Vesuvius erupted in AD 79, it buried Herculaneum and preserved the Villa of the Papyri beneath volcanic material. The library's carbonized papyrus scrolls cannot safely be unrolled by ordinary methods, but modern imaging can reveal layers and traces of writing inside them. Researchers are working to recover texts without physically opening the scrolls. An ancient library may still contain works the world has never read.",
+      "script_sha256": "f7a434f8dcb7381332225262e15af748c6cc42c0464264cec9ff7daeb4abc07a",
+      "video_sha256": "77a057015ee03e8c6241da070033ad2d4a6f791e84a552aa8011ebcf592427ee",
+      "seed_topic": "The Scrolls That Survived in a Roman Villa",
+      "run_id": "50388725627",
+      "run_number": "133",
+      "run_attempt": "1",
+      "created_at": "2026-12-18T21:13:44.027132+00:00",
+      "video_id": null
     }
   ]
 }
