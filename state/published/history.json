@@ -76,7 +76,8 @@
     "Angkor's Reservoirs Supported a Vast City",
     "The First Modern Olympic Games Returned to Athens",
     "The Painted Faces That Preserved Roman-Egyptian Lives",
-    "The Discovery of Tutankhamun's Tomb"
+    "The Discovery of Tutankhamun's Tomb",
+    "The Map That Helped Track a Cholera Outbreak"
   ],
   "entries": [
     {
@@ -1008,6 +1009,20 @@
       "created_at": "2026-12-17T21:17:21.243860+00:00",
       "video_id": "iS-QuChRKO0",
       "published_at": "2026-12-17T21:17:25.432232+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Map That Helped Track a Cholera Outbreak",
+      "topic_key": "the map that helped track a cholera outbreak",
+      "script": "One London doctor used a map to challenge a deadly theory. During the 1854 cholera outbreak in Soho, John Snow marked where victims lived and noticed a concentration around a public water pump on Broad Street. He argued that contaminated water, not poisonous air, was spreading the illness. The pump handle was removed after his recommendation, although the outbreak was already declining. His investigation became an influential example of using geography and evidence to understand disease.",
+      "script_sha256": "1141f014b8eab02f1302b6790da2aaca16e270ae7a302e86271edc0b3ec820e9",
+      "video_sha256": "0dd3459fdc1396cf1131c305e6c48df0f2f4d8c4d73f5d9f7a7528c203788e3a",
+      "seed_topic": "The Map That Helped Track a Cholera Outbreak",
+      "run_id": "50321250661",
+      "run_number": "132",
+      "run_attempt": "1",
+      "created_at": "2026-12-18T15:12:14.824421+00:00",
+      "video_id": null
     }
   ]
 }
