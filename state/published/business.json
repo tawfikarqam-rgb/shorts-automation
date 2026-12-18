@@ -76,7 +76,8 @@
     "The Handheld Game Console That Lasted for Years",
     "The Consumer Goods Company That Helped Popularize Brand Management",
     "The Hybrid Car That Helped Make Electrification Mainstream",
-    "The Toy Studio That Turned Storyboards into a Production System"
+    "The Toy Studio That Turned Storyboards into a Production System",
+    "The Retailer That Made Its Own Store Brand a Main Attraction"
   ],
   "entries": [
     {
@@ -1008,6 +1009,20 @@
       "created_at": "2026-12-17T21:17:05.604429+00:00",
       "video_id": "6PlM5k9j0j0",
       "published_at": "2026-12-17T21:17:10.391506+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Retailer That Made Its Own Store Brand a Main Attraction",
+      "topic_key": "the retailer that made its own store brand a main attraction",
+      "script": "Trader Joe's built a grocery identity around a curated assortment, many private-label products, and a distinctive store experience. By focusing on a smaller selection than many large supermarkets, it can introduce unusual products and maintain a recognizable personality. Private labels can also give retailers more control over sourcing and pricing. The model depends on customers trusting the retailer to choose products worth trying.",
+      "script_sha256": "4741a6d09ac41a90b6027e6e53147235aa99bcafaf3b6eea93198f5460b6666b",
+      "video_sha256": "accb1e58cf783d0aa8237ebb23a3b793d3f56b041d8192f6f5567811716bf43f",
+      "seed_topic": "The Retailer That Made Its Own Store Brand a Main Attraction",
+      "run_id": "50321250661",
+      "run_number": "132",
+      "run_attempt": "1",
+      "created_at": "2026-12-18T15:03:18.999300+00:00",
+      "video_id": null
     }
   ]
 }
