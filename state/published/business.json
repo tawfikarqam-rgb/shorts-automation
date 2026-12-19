@@ -1043,7 +1043,7 @@
       "published_at": "2026-12-18T21:13:57.441351+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Music Service That Mixed Free Listening with Subscriptions",
       "topic_key": "the music service that mixed free listening with subscriptions",
       "script": "Spotify launched in 2008 with a model that combined an advertising-supported free tier and paid subscriptions. The free service helped attract listeners, while premium features such as ad-free playback gave some users a reason to pay. The model also depends on licensing agreements and payments to rights holders. Freemium can grow an audience, but the economics work only when revenue can support the cost of serving it.",
@@ -1054,7 +1054,8 @@
       "run_number": "134",
       "run_attempt": "1",
       "created_at": "2026-12-19T14:10:55.654366+00:00",
-      "video_id": null
+      "video_id": "3p5OtRVgzms",
+      "published_at": "2026-12-19T14:10:59.448286+00:00"
     }
   ]
 }
