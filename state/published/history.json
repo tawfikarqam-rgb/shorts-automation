@@ -1059,7 +1059,7 @@
       "published_at": "2026-12-19T14:11:14.586822+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "A Moon Landing Mission Became a Fight to Get Home",
       "topic_key": "a moon landing mission became a fight to get home",
       "script": "A Moon landing mission suddenly became a rescue operation. In April 1970, an oxygen tank failure aboard Apollo 13 damaged the spacecraft and left the crew without normal power and water supplies. The lunar landing was abandoned. The astronauts used the Lunar Module as a temporary lifeboat while mission controllers worked through new procedures to conserve power and other resources. Apollo 13 returned safely, becoming a famous example of engineering under pressure and teamwork under extreme conditions.",
@@ -1070,7 +1070,8 @@
       "run_number": "135",
       "run_attempt": "1",
       "created_at": "2026-12-19T20:26:38.004324+00:00",
-      "video_id": null
+      "video_id": "6PCLxDzttIQ",
+      "published_at": "2026-12-19T20:26:42.354273+00:00"
     }
   ]
 }
