@@ -1043,7 +1043,7 @@
       "published_at": "2026-12-18T21:13:48.801140+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Stamp That Changed How the World Sent Letters",
       "topic_key": "the stamp that changed how the world sent letters",
       "script": "A tiny black stamp changed who paid to send letters. Britain changed its postal system in 1840 by introducing adhesive stamps that let the sender pay in advance. The Penny Black carried a portrait of the young Queen Victoria and covered a standard one-penny letter. The reform made postage simpler and more predictable, helping mail become more accessible. A small printed label helped transform a service used across an expanding society and became a model for postal systems elsewhere.",
@@ -1054,7 +1054,8 @@
       "run_number": "134",
       "run_attempt": "1",
       "created_at": "2026-12-19T14:11:09.838975+00:00",
-      "video_id": null
+      "video_id": "s6BKgjAKKkY",
+      "published_at": "2026-12-19T14:11:14.586822+00:00"
     }
   ]
 }
