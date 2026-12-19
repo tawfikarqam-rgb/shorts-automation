@@ -79,7 +79,8 @@
     "The Discovery of Tutankhamun's Tomb",
     "The Map That Helped Track a Cholera Outbreak",
     "The Scrolls That Survived in a Roman Villa",
-    "The Stamp That Changed How the World Sent Letters"
+    "The Stamp That Changed How the World Sent Letters",
+    "A Moon Landing Mission Became a Fight to Get Home"
   ],
   "entries": [
     {
@@ -1056,6 +1057,20 @@
       "created_at": "2026-12-19T14:11:09.838975+00:00",
       "video_id": "s6BKgjAKKkY",
       "published_at": "2026-12-19T14:11:14.586822+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "A Moon Landing Mission Became a Fight to Get Home",
+      "topic_key": "a moon landing mission became a fight to get home",
+      "script": "A Moon landing mission suddenly became a rescue operation. In April 1970, an oxygen tank failure aboard Apollo 13 damaged the spacecraft and left the crew without normal power and water supplies. The lunar landing was abandoned. The astronauts used the Lunar Module as a temporary lifeboat while mission controllers worked through new procedures to conserve power and other resources. Apollo 13 returned safely, becoming a famous example of engineering under pressure and teamwork under extreme conditions.",
+      "script_sha256": "fc74dda38f814360ecbe3f255b5bd87330b4fa1e3a0722d0a8600acf93def494",
+      "video_sha256": "12708953db8166a37af100d2ce0f92b8a546bac56a7e08ba51ebdcf6ead22361",
+      "seed_topic": "A Moon Landing Mission Became a Fight to Get Home",
+      "run_id": "50534572789",
+      "run_number": "135",
+      "run_attempt": "1",
+      "created_at": "2026-12-19T20:26:38.004324+00:00",
+      "video_id": null
     }
   ]
 }
