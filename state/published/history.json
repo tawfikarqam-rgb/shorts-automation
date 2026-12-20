@@ -81,7 +81,8 @@
     "The Scrolls That Survived in a Roman Villa",
     "The Stamp That Changed How the World Sent Letters",
     "A Moon Landing Mission Became a Fight to Get Home",
-    "The Bridge That Opened Across the Thames"
+    "The Bridge That Opened Across the Thames",
+    "The Roman Aqueduct That Still Stands in Southern France"
   ],
   "entries": [
     {
@@ -1088,6 +1089,20 @@
       "created_at": "2026-12-20T14:34:34.875099+00:00",
       "video_id": "vhImC9S4mLo",
       "published_at": "2026-12-20T14:34:40.421384+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Roman Aqueduct That Still Stands in Southern France",
+      "topic_key": "the roman aqueduct that still stands in southern france",
+      "script": "How did Roman engineers carry water across a deep valley? The Pont du Gard in southern France carried an aqueduct across the Gardon River valley on stacked stone arches. It formed one section of a much longer system that transported water toward Nemausus, now Nîmes. The builders had to maintain a carefully controlled gradient over a long distance, allowing gravity to do the work. The surviving bridge is impressive, but its greatest achievement was being part of a network that made a city function.",
+      "script_sha256": "d4b5fe382bc9d3690a94e05f812097b89369c30616d16f1d9236b47ddb52909f",
+      "video_sha256": "58854747b34706181b2c26975165a26cce7b26f6ad5a0e9143d891d5f9eabcd4",
+      "seed_topic": "The Roman Aqueduct That Still Stands in Southern France",
+      "run_id": "50676576178",
+      "run_number": "137",
+      "run_attempt": "1",
+      "created_at": "2026-12-20T20:48:32.657617+00:00",
+      "video_id": null
     }
   ]
 }
