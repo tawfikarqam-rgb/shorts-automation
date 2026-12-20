@@ -80,7 +80,8 @@
     "The Map That Helped Track a Cholera Outbreak",
     "The Scrolls That Survived in a Roman Villa",
     "The Stamp That Changed How the World Sent Letters",
-    "A Moon Landing Mission Became a Fight to Get Home"
+    "A Moon Landing Mission Became a Fight to Get Home",
+    "The Bridge That Opened Across the Thames"
   ],
   "entries": [
     {
@@ -1072,6 +1073,20 @@
       "created_at": "2026-12-19T20:26:38.004324+00:00",
       "video_id": "6PCLxDzttIQ",
       "published_at": "2026-12-19T20:26:42.354273+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Bridge That Opened Across the Thames",
+      "topic_key": "the bridge that opened across the thames",
+      "script": "London built a bridge that could split open for passing ships. Tower Bridge, opened in 1894, used two lifting bascules that could rise while pedestrians crossed the high-level walkways between its towers. The design solved a difficult problem: the city needed a new river crossing without blocking access to the busy Pool of London. Its machinery and architecture made the bridge both practical and instantly recognizable. More than a landmark, it remains a working piece of engineering over the Thames.",
+      "script_sha256": "51fb5f0012496b27687bbce335e38d975900c418a7f0908dd2be33d638c7f4c2",
+      "video_sha256": "745566d9d7872c06ef0f262c23f37ae8fb52e87bcb5e995c1664d3fcf7dd7382",
+      "seed_topic": "The Bridge That Opened Across the Thames",
+      "run_id": "50637752800",
+      "run_number": "136",
+      "run_attempt": "1",
+      "created_at": "2026-12-20T14:34:34.875099+00:00",
+      "video_id": null
     }
   ]
 }
