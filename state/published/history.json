@@ -82,7 +82,8 @@
     "The Stamp That Changed How the World Sent Letters",
     "A Moon Landing Mission Became a Fight to Get Home",
     "The Bridge That Opened Across the Thames",
-    "The Roman Aqueduct That Still Stands in Southern France"
+    "The Roman Aqueduct That Still Stands in Southern France",
+    "Magna Carta Was Cancelled Just Weeks After It Was Sealed"
   ],
   "entries": [
     {
@@ -1104,6 +1105,20 @@
       "created_at": "2026-12-20T20:48:32.657617+00:00",
       "video_id": "y8hE2ndTMsA",
       "published_at": "2026-12-20T20:48:36.798616+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "Magna Carta Was Cancelled Just Weeks After It Was Sealed",
+      "topic_key": "magna carta was cancelled just weeks after it was sealed",
+      "script": "A famous charter was cancelled weeks after it was sealed. In June 1215, King John agreed to Magna Carta after pressure from rebellious barons. The charter set limits on royal power and promised certain legal protections, but it did not end the conflict. In August, Pope Innocent III annulled it, and civil war followed. The document survived because later rulers reissued revised versions, giving it a much longer life than its first agreement and preserving its legacy for later generations.",
+      "script_sha256": "57a65ce831029a1a16606ae98223ceec95933c80fe84ddaddc7fcb705dcde583",
+      "video_sha256": "cbd6d7c40034a24fe2a8235901f5178b5faa098f65ada9d94bcc57263298b5c5",
+      "seed_topic": "Magna Carta Was Cancelled Just Weeks After It Was Sealed",
+      "run_id": "50862882162",
+      "run_number": "138",
+      "run_attempt": "1",
+      "created_at": "2026-12-21T17:57:28.693011+00:00",
+      "video_id": null
     }
   ]
 }
