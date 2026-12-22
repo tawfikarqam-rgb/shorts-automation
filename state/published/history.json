@@ -83,7 +83,8 @@
     "A Moon Landing Mission Became a Fight to Get Home",
     "The Bridge That Opened Across the Thames",
     "The Roman Aqueduct That Still Stands in Southern France",
-    "Magna Carta Was Cancelled Just Weeks After It Was Sealed"
+    "Magna Carta Was Cancelled Just Weeks After It Was Sealed",
+    "London's Beer Flood Came From a Broken Brewery Vat"
   ],
   "entries": [
     {
@@ -1120,6 +1121,20 @@
       "created_at": "2026-12-21T17:57:28.693011+00:00",
       "video_id": "Gq31yfVir5w",
       "published_at": "2026-12-21T17:57:33.691149+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "London's Beer Flood Came From a Broken Brewery Vat",
+      "topic_key": "london s beer flood came from a broken brewery vat",
+      "script": "A brewery accident sent beer rushing through a London neighborhood. In October 1814, a huge vat at the Meux and Company brewery ruptured, damaging other containers and sending beer into nearby streets and homes in St Giles. The flood overwhelmed parts of the crowded neighborhood and became one of the strangest industrial disasters in British history. It was not a festival or a prank: the accident exposed the risks of enormous storage vessels operating beside densely populated homes.",
+      "script_sha256": "7012bd9eef8d8f7c98db8d8b46bc8a8fadb3be4c755ff0a1348d3fe8312b1c4d",
+      "video_sha256": "d9decd10290d277726197ae6caa14aabd0d2c2b9feb51bae7921f4ae01876a17",
+      "seed_topic": "London's Beer Flood Came From a Broken Brewery Vat",
+      "run_id": "51101179479",
+      "run_number": "139",
+      "run_attempt": "1",
+      "created_at": "2026-12-22T15:59:59.682085+00:00",
+      "video_id": null
     }
   ]
 }
