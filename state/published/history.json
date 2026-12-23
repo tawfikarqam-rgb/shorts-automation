@@ -85,7 +85,8 @@
     "The Roman Aqueduct That Still Stands in Southern France",
     "Magna Carta Was Cancelled Just Weeks After It Was Sealed",
     "London's Beer Flood Came From a Broken Brewery Vat",
-    "The Medieval Clock That Still Keeps Time"
+    "The Medieval Clock That Still Keeps Time",
+    "The Medieval Chess Pieces Buried on a Scottish Island"
   ],
   "entries": [
     {
@@ -1152,6 +1153,20 @@
       "created_at": "2026-12-22T22:03:38.633073+00:00",
       "video_id": "408v_Mp73ZI",
       "published_at": "2026-12-22T22:03:43.960262+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Medieval Chess Pieces Buried on a Scottish Island",
+      "topic_key": "the medieval chess pieces buried on a scottish island",
+      "script": "A hidden medieval treasure left one question unanswered. The Lewis hoard, discovered on the Isle of Lewis and exhibited in 1831, contained 93 gaming pieces, including figures from several chess sets. Most were carved from walrus ivory, probably in Norway in the late twelfth or early thirteenth century. Their expressive faces and detailed clothing reveal a world linked by trade across the North Atlantic. The person who buried them remains unknown, as does the reason they were hidden.",
+      "script_sha256": "1dcc4098d86339291134f3c7b63cc6c2f06a4047fb79e2dd2622c9a0753449c0",
+      "video_sha256": "66a5f1eb380da572906d5390ff1b4035ca975a27247394db421178b616826779",
+      "seed_topic": "The Medieval Chess Pieces Buried on a Scottish Island",
+      "run_id": "51372965033",
+      "run_number": "141",
+      "run_attempt": "1",
+      "created_at": "2026-12-23T15:49:35.432069+00:00",
+      "video_id": null
     }
   ]
 }
