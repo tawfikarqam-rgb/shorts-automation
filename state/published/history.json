@@ -88,7 +88,8 @@
     "The Medieval Clock That Still Keeps Time",
     "The Medieval Chess Pieces Buried on a Scottish Island",
     "The Stone Enclosures of Great Zimbabwe",
-    "The Printed Scroll Dated to the Year 868"
+    "The Printed Scroll Dated to the Year 868",
+    "The Teenager Who Unearthed a Giant Sea Reptile"
   ],
   "entries": [
     {
@@ -1200,6 +1201,20 @@
       "created_at": "2026-12-24T15:44:56.858044+00:00",
       "video_id": "jsSNy69BzgU",
       "published_at": "2026-12-24T15:45:00.709569+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Teenager Who Unearthed a Giant Sea Reptile",
+      "topic_key": "the teenager who unearthed a giant sea reptile",
+      "script": "A strange fossil skull changed one teenager's life. In 1811, Joseph Anning found the skull of an enormous marine reptile near Lyme Regis. His younger sister Mary later uncovered the rest of the skeleton, working carefully through the rock over many months. The specimen became one of the first largely complete ichthyosaurs to be scientifically described. Mary went on to make other major fossil discoveries, despite having little formal education and receiving limited recognition during her lifetime.",
+      "script_sha256": "f084060fdac9af74411158528a375940b908a1fea26ff29cb95493d71d4d6b61",
+      "video_sha256": "86959bf6cfd2e00cefda84316974de467af4ca1705db4b3d86b5b38b3b9c9f0f",
+      "seed_topic": "The Teenager Who Unearthed a Giant Sea Reptile",
+      "run_id": "51674167098",
+      "run_number": "144",
+      "run_attempt": "1",
+      "created_at": "2026-12-24T22:01:05.825333+00:00",
+      "video_id": null
     }
   ]
 }
