@@ -1219,7 +1219,7 @@
       "published_at": "2026-12-24T22:01:09.840725+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Dome Brunelleschi Built Over Florence",
       "topic_key": "the dome brunelleschi built over florence",
       "script": "Florence's cathedral needed a dome no builder knew how to support. The enormous opening was too wide for ordinary construction methods, and a forest of wooden scaffolding would have been impractical. Filippo Brunelleschi developed a way to raise the structure using carefully arranged masonry, brickwork, and construction techniques that supported the dome as it grew. The work took decades and became a defining feat of Renaissance engineering. The breakthrough was not a miracle: it was a bold solution to a problem builders had struggled to solve.",
@@ -1230,7 +1230,8 @@
       "run_number": "145",
       "run_attempt": "1",
       "created_at": "2026-12-25T15:45:27.754948+00:00",
-      "video_id": null
+      "video_id": "tVdN-8Y_Pd8",
+      "published_at": "2026-12-25T15:45:33.025671+00:00"
     }
   ]
 }
