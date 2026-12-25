@@ -1235,7 +1235,7 @@
       "published_at": "2026-12-25T15:45:33.025671+00:00"
     },
     {
-      "status": "reserved",
+      "status": "published",
       "topic": "The Lock System That Made the Panama Canal Possible",
       "topic_key": "the lock system that made the panama canal possible",
       "script": "How can a ship cross Panama without sailing around South America? The Panama Canal solved the problem with locks that lift vessels up to Gatun Lake and lower them toward the opposite ocean. When the canal opened in 1914, it created a much shorter route between the Atlantic and Pacific. Building it demanded massive excavation, disease-control campaigns, and complex engineering. It was not a sea-level ditch; it was a carefully controlled staircase for ships, changing global shipping and geopolitics.",
@@ -1246,7 +1246,8 @@
       "run_number": "146",
       "run_attempt": "1",
       "created_at": "2026-12-25T21:59:54.520826+00:00",
-      "video_id": null
+      "video_id": "THRcHuV8AwM",
+      "published_at": "2026-12-25T21:59:58.760819+00:00"
     }
   ]
 }
