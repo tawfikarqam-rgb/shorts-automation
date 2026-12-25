@@ -89,7 +89,8 @@
     "The Medieval Chess Pieces Buried on a Scottish Island",
     "The Stone Enclosures of Great Zimbabwe",
     "The Printed Scroll Dated to the Year 868",
-    "The Teenager Who Unearthed a Giant Sea Reptile"
+    "The Teenager Who Unearthed a Giant Sea Reptile",
+    "The Dome Brunelleschi Built Over Florence"
   ],
   "entries": [
     {
@@ -1216,6 +1217,20 @@
       "created_at": "2026-12-24T22:01:05.825333+00:00",
       "video_id": "GGBq9PomM9s",
       "published_at": "2026-12-24T22:01:09.840725+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Dome Brunelleschi Built Over Florence",
+      "topic_key": "the dome brunelleschi built over florence",
+      "script": "Florence's cathedral needed a dome no builder knew how to support. The enormous opening was too wide for ordinary construction methods, and a forest of wooden scaffolding would have been impractical. Filippo Brunelleschi developed a way to raise the structure using carefully arranged masonry, brickwork, and construction techniques that supported the dome as it grew. The work took decades and became a defining feat of Renaissance engineering. The breakthrough was not a miracle: it was a bold solution to a problem builders had struggled to solve.",
+      "script_sha256": "9e3dea2c8385e53cb43a9e645d3663af20e947981fe0a6578cd73f708ebfb3eb",
+      "video_sha256": "8593dbd5af21c34b0cd45fabf2b0ebe77e80ef098b29256f1ddc801f9d02b2a1",
+      "seed_topic": "The Dome Brunelleschi Built Over Florence",
+      "run_id": "51808850768",
+      "run_number": "145",
+      "run_attempt": "1",
+      "created_at": "2026-12-25T15:45:27.754948+00:00",
+      "video_id": null
     }
   ]
 }
