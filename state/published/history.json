@@ -90,7 +90,8 @@
     "The Stone Enclosures of Great Zimbabwe",
     "The Printed Scroll Dated to the Year 868",
     "The Teenager Who Unearthed a Giant Sea Reptile",
-    "The Dome Brunelleschi Built Over Florence"
+    "The Dome Brunelleschi Built Over Florence",
+    "The Lock System That Made the Panama Canal Possible"
   ],
   "entries": [
     {
@@ -1232,6 +1233,20 @@
       "created_at": "2026-12-25T15:45:27.754948+00:00",
       "video_id": "tVdN-8Y_Pd8",
       "published_at": "2026-12-25T15:45:33.025671+00:00"
+    },
+    {
+      "status": "reserved",
+      "topic": "The Lock System That Made the Panama Canal Possible",
+      "topic_key": "the lock system that made the panama canal possible",
+      "script": "How can a ship cross Panama without sailing around South America? The Panama Canal solved the problem with locks that lift vessels up to Gatun Lake and lower them toward the opposite ocean. When the canal opened in 1914, it created a much shorter route between the Atlantic and Pacific. Building it demanded massive excavation, disease-control campaigns, and complex engineering. It was not a sea-level ditch; it was a carefully controlled staircase for ships, changing global shipping and geopolitics.",
+      "script_sha256": "c4e845723fc07b9a988090096c9daf507c0c2ec7382e9507361f8645bd5b62fd",
+      "video_sha256": "72058a396e95c686c6a39c0f089d181b4a8aa7824052dd6a03c5ad675d352765",
+      "seed_topic": "The Lock System That Made the Panama Canal Possible",
+      "run_id": "51853838271",
+      "run_number": "146",
+      "run_attempt": "1",
+      "created_at": "2026-12-25T21:59:54.520826+00:00",
+      "video_id": null
     }
   ]
 }
